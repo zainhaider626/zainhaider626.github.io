@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nvisco.com/</loc>
-    <lastmod>2026-09-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://nvisco.com/</loc></url>
+<url><loc>https://nvisco.com/engineering.html</loc></url>
+<url><loc>https://nvisco.com/standards.html</loc></url>
+<url><loc>https://nvisco.com/policies.html</loc></url>
+<url><loc>https://nvisco.com/join.html</loc></url>
 </urlset>
