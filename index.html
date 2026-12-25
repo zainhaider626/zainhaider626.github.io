@@ -1,222 +1,1623 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NVISCO — Industrial Intelligence & Engineering</title>
-<meta name="description" content="NVISCO develops industrial electronics, robotics, intelligent systems and software to help connect, monitor, maintain and improve industrial equipment.">
-<meta name="theme-color" content="#080d14">
-<meta name="color-scheme" content="dark">
-<link rel="canonical" href="https://nvisco.com/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="NVISCO — Industrial Intelligence & Engineering">
-<meta property="og:description" content="Connecting industrial equipment, engineering expertise and intelligent systems.">
-<meta property="og:image" content="https://nvisco.com/system.gif">
-<link rel="icon" href="favi.jpeg" type="image/jpeg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>NVISCO, Your Excellence Partner in Hardware Engineering</title>
+<link href="https://nvisco.com/" rel="canonical"/>
+<meta content="Nvisco is an engineering partner for intelligent systems and robotics: PCB design up to 14 layers, parametric CAD, embedded firmware, from idea to product ready." name="description"/>
+<meta content="Hardware design, PCB layout, robotics, firmware development, Fusion 360, embedded systems, Pakistan, nvisco" name="keywords"/>
+<meta content="Zain Haider" name="author"/>
+<meta content="#050505" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="website" property="og:type"/>
+<meta content="NVISCO, Your Excellence Partner" property="og:title"/>
+<meta content="PCB, CAD and firmware from idea to product ready." property="og:description"/>
+<meta content="https://nvisco.com/pcb.png" property="og:image"/>
+<link href="favicon.png" rel="icon" type="image/png"/>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-84SH875DCC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-84SH875DCC');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Nvisco","slogan":"Your Excellence Partner","url":"https://nvisco.com/","logo":"https://nvisco.com/nvisco-logo-mark.png","email":"nvisco.pak@gmail.com","address":{"@type":"PostalAddress","addressCountry":"PK"}}</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://cdn.simpleicons.org" rel="preconnect"/>
+<!-- Preload critical poster images for zero visual delay -->
+<link as="image" fetchpriority="high" href="pcb_board.gif" rel="preload"/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#080d14;--bg2:#0c131d;--panel:#101a27;--panel2:#121f2d;--line:rgba(192,211,233,.13);--text:#f3f6fa;--muted:#a0adbd;--soft:#748398;--blue:#75b8ff;--blue2:#328de8;--max:1220px;--pad:clamp(20px,5vw,42px);--ease:cubic-bezier(.2,.8,.2,1)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{background:var(--bg);color:var(--text);font:400 15px/1.7 'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit}
-.wrap{width:min(100% - 2*var(--pad),var(--max));margin:auto}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#9bb5d2;font:700 10px/1.2 'Manrope',sans-serif;letter-spacing:.2em;text-transform:uppercase}
-.eyebrow:before{content:"";width:24px;height:1px;background:var(--blue)}
-.section{padding:clamp(76px,10vw,132px) 0}
-.section-head{max-width:720px;margin-bottom:44px}
-.section-head h2{font:600 clamp(34px,5vw,58px)/1.08 'Manrope',sans-serif;letter-spacing:-.055em;margin:18px 0}
-.section-head p{color:var(--muted);max-width:62ch;font-size:16px}
-.topbar{position:fixed;inset:0 0 auto;z-index:20;padding:14px var(--pad);background:linear-gradient(180deg,rgba(8,13,20,.94),rgba(8,13,20,.72));backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.06)}
-.nav{width:min(100%,var(--max));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:48px}
-.brand{display:flex;align-items:center;gap:12px;font:800 14px/1 'Manrope',sans-serif;letter-spacing:.24em}
-.brand img{width:38px;height:38px;object-fit:contain}
-.navlinks{display:flex;align-items:center;gap:27px;color:#b9c4d1;font-size:13px}
-.navlinks a{transition:color .2s}.navlinks a:hover{color:#fff}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 20px;border:1px solid rgba(139,190,244,.42);border-radius:5px;background:linear-gradient(135deg,#8dc7ff,#4b9ae8);color:#07111d;font:700 12px 'Manrope',sans-serif;letter-spacing:.02em;transition:transform .2s,filter .2s}
-.nav-cta{min-height:40px;padding:0 16px}
-.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.btn.secondary{background:rgba(255,255,255,.035);border-color:rgba(204,221,240,.24);color:#eaf2fb}
-.menu{display:none;background:transparent;color:#fff;border:1px solid var(--line);padding:9px 12px;border-radius:4px}
-.hero{position:relative;min-height:790px;padding:160px 0 86px;overflow:hidden;background:radial-gradient(ellipse at 78% 32%,rgba(37,105,173,.22),transparent 34%),linear-gradient(120deg,#080d14 5%,#0a1420 62%,#0b1724)}
-.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(180,211,243,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,211,243,.045) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(90deg,transparent,#000 65%,transparent)}
-.hero:after{content:"";position:absolute;width:620px;height:620px;right:-170px;top:80px;border:1px solid rgba(104,172,237,.12);border-radius:50%;box-shadow:0 0 0 70px rgba(104,172,237,.025),0 0 0 140px rgba(104,172,237,.018);pointer-events:none}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(38px,6vw,90px);align-items:center}
-.hero h1{font:600 clamp(48px,6.5vw,82px)/.99 'Manrope',sans-serif;letter-spacing:-.07em;margin:24px 0}
-.hero h1 span{display:block;color:#8ebbe7}
-.hero-copy{max-width:560px;color:#aab7c7;font-size:17px;line-height:1.8}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero-note{margin-top:28px;color:#74879b;font-size:11px;letter-spacing:.04em}
-.hero-visual{position:relative;min-height:460px;border:1px solid rgba(163,200,239,.2);background:linear-gradient(145deg,rgba(20,38,57,.8),rgba(8,15,24,.92));padding:12px;box-shadow:0 35px 100px rgba(0,0,0,.34)}
-.hero-visual img{width:100%;height:435px;object-fit:cover;opacity:.88;filter:saturate(.78) contrast(1.06)}
-.visual-caption{position:absolute;left:28px;right:28px;bottom:27px;display:flex;justify-content:space-between;gap:20px;align-items:end}
-.visual-caption strong{font:700 11px 'Manrope';letter-spacing:.14em;text-transform:uppercase}
-.visual-caption span{font-size:11px;color:#b2c4d7}
-.statusline{display:flex;gap:24px;flex-wrap:wrap;margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#8b9bad;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-.statusline span{display:flex;align-items:center;gap:9px}.dot{width:6px;height:6px;background:#77baff;border-radius:50%;box-shadow:0 0 12px #77baff}
-.intro-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0a111a;padding:30px 0}
-.intro-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px}
-.intro-band p{color:#b4c0ce;max-width:760px;font-size:15px}
-.intro-band strong{color:#fff}
-.platform{background:linear-gradient(180deg,#0a111a,#0b1420)}
-.platform-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:60px;align-items:start}
-.platform-copy h2{font:600 clamp(36px,5vw,58px)/1.08 'Manrope';letter-spacing:-.055em;margin:18px 0}
-.platform-copy p{color:var(--muted);font-size:16px}
-.platform-copy .btn{margin-top:28px}
-.modules{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.module{min-height:188px;padding:24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(21,38,56,.76),rgba(13,23,35,.7));transition:border-color .25s,transform .25s}
-.module:hover{border-color:rgba(117,184,255,.55);transform:translateY(-3px)}
-.module .n{font:700 10px 'Manrope';color:#79b8f3;letter-spacing:.18em}
-.module h3{font:700 18px 'Manrope';margin:20px 0 8px}
-.module p{color:#94a5b8;font-size:13px;line-height:1.65}
-.module .state{display:inline-block;margin-top:14px;color:#7e9ab7;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
-.principle{padding:22px 24px;border-left:2px solid #5fa8ef;background:rgba(81,149,216,.07);color:#aabbd0;font-size:13px;margin-top:28px}
-.divisions{background:#080d14}
-.division-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.division{position:relative;min-height:350px;overflow:hidden;border:1px solid var(--line);background:#0e1722}
-.division img{width:100%;height:178px;object-fit:cover;opacity:.8;filter:saturate(.72);transition:transform .5s,opacity .3s}
-.division:hover img{transform:scale(1.04);opacity:1}
-.division-body{padding:22px}
-.division .index{font:700 10px 'Manrope';color:#78b6ef;letter-spacing:.18em}
-.division h3{font:700 18px 'Manrope';margin:12px 0 8px}
-.division p{font-size:12px;line-height:1.7;color:#99a8b8}
-.division .focus{display:block;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:10px;color:#c3d5e8;letter-spacing:.06em}
-.lifecycle{background:#0b1420;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.lifecycle-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line)}
-.phase{padding:25px 20px;min-height:200px;border-right:1px solid var(--line)}
-.phase:last-child{border-right:0}
-.phase .num{color:#6eb4f5;font:700 11px 'Manrope';letter-spacing:.14em}
-.phase h3{font:700 16px 'Manrope';margin:20px 0 9px}
-.phase p{font-size:12px;line-height:1.65;color:#96a6b8}
-.work{background:#080d14}
-.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.work-card{border:1px solid var(--line);background:#0e1722;padding:12px}
-.work-card img{width:100%;height:210px;object-fit:cover;background:#101b28}
-.work-card h3{font:700 16px 'Manrope';margin:17px 8px 5px}
-.work-card p{font-size:12px;color:#91a2b4;margin:0 8px 12px}
-.work-card .tag{margin:0 8px 8px;display:inline-block;font-size:9px;color:#9fc9f1;letter-spacing:.14em;text-transform:uppercase}
-.about{background:linear-gradient(140deg,#0c1723,#080d14)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.about-panel{padding:36px;border:1px solid var(--line);background:rgba(17,31,46,.62)}
-.about-panel h3{font:700 22px 'Manrope';margin-bottom:14px}
-.about-panel p{color:#a1b0c0;font-size:14px}
-.about-points{display:grid;gap:14px;margin-top:25px}
-.about-points div{display:flex;gap:12px;color:#c3d0de;font-size:13px}
-.about-points i{width:7px;height:7px;flex:none;margin-top:8px;border-radius:50%;background:#70b4f5}
-.cta{padding:90px 0;background:radial-gradient(ellipse at 50% 0%,rgba(48,122,192,.18),transparent 58%),#0b1420;border-top:1px solid var(--line)}
-.cta-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:clamp(28px,5vw,54px);border:1px solid rgba(139,190,244,.22);background:linear-gradient(120deg,rgba(20,42,63,.8),rgba(11,20,31,.9))}
-.cta-box h2{font:600 clamp(32px,4vw,48px)/1.1 'Manrope';letter-spacing:-.05em;margin:14px 0}
-.cta-box p{max-width:580px;color:#a4b3c3}
-.footer{padding:35px 0 45px;border-top:1px solid var(--line);color:#8393a5;font-size:11px}
-.footer-in{display:flex;justify-content:space-between;gap:24px;align-items:center}
-.footer-brand{display:flex;align-items:center;gap:10px;color:#e5edf6;font:800 12px 'Manrope';letter-spacing:.2em}
-.footer-brand img{width:30px;height:30px;object-fit:contain}
-.footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.footer a:hover{color:#fff}
-@media(max-width:980px){.hero-grid,.platform-grid,.about-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-visual{min-height:360px}.hero-visual img{height:340px}.division-grid{grid-template-columns:repeat(2,1fr)}.lifecycle-grid{grid-template-columns:repeat(2,1fr)}.phase{border-bottom:1px solid var(--line)}.phase:nth-child(2n){border-right:0}.phase:last-child{grid-column:1/-1}.work-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:700px){.navlinks{display:none;position:absolute;top:62px;left:var(--pad);right:var(--pad);padding:18px;background:#101a27;border:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:13px 5px;border-bottom:1px solid var(--line)}.navlinks a:last-child{border-bottom:0}.menu{display:block}.nav-cta{display:none}.hero{padding-top:130px}.hero h1{font-size:clamp(46px,13vw,66px)}.hero-visual{min-height:280px}.hero-visual img{height:260px}.visual-caption{left:20px;right:20px;bottom:20px}.statusline{margin-top:44px;gap:12px 20px}.intro-band .wrap,.cta-box,.footer-in{align-items:flex-start;flex-direction:column}.modules{grid-template-columns:1fr}.division-grid,.work-grid{grid-template-columns:1fr}.division{min-height:0}.division img{height:210px}.lifecycle-grid{grid-template-columns:1fr}.phase,.phase:nth-child(2n){border-right:0;border-bottom:1px solid var(--line);min-height:0}.phase:last-child{grid-column:auto;border-bottom:0}.work-card img{height:230px}.about-panel{padding:25px}.footer-links{gap:15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+:root{ --ink:#0b0b0c;--ink-2:#2b2b2f;--mute:#66666c;--paper:#f2f2f3; --dark:#0d1115;--dark-2:#151a20; --line:rgba(11,11,12,.10);--line-2:rgba(11,11,12,.16); --w:1200px;--pad:clamp(20px,4vw,32px);--sec:clamp(64px,8vw,110px);--nav-h:60px; --r-xl:28px;--r-lg:22px;--ease:cubic-bezier(.22,1,.36,1); --sans:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif; --serif:'Playfair Display',Georgia,'Times New Roman',serif; color-scheme:light }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;scrollbar-gutter:stable;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html.lock{overflow:hidden}
+body{font:400 16px/1.6 var(--sans);color:var(--ink);background:var(--paper);overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+a{color:inherit;text-decoration:none}
+img,video,svg{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;-webkit-tap-highlight-color:transparent}
+address{font-style:normal}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{width:100%;max-width:var(--w);margin-inline:auto;padding-inline:var(--pad)}
+.sec{padding-block:var(--sec)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head h2{font-size:clamp(30px,4vw,50px)}
+.sec-sub{max-width:56ch;margin-top:14px;font-size:clamp(15px,1.3vw,17px);color:var(--mute)}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:600 14px/1 var(--sans);white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s}
+@media (hover:hover){.btn:hover{background:transparent;color:var(--ink)}}
+.btn--lt{background:#fff;color:#0b0b0c;border-color:#fff}
+@media (hover:hover){.btn--lt:hover{background:transparent;color:#fff}}
+.btn--dim{background:rgba(255,255,255,.05);color:#fff;border-color:rgba(255,255,255,.28)}
+@media (hover:hover){.btn--dim:hover{background:rgba(255,255,255,.14);color:#fff;border-color:#fff}}
+.btn--sm{min-height:40px;padding:0 20px;font-size:13px}
+.ic{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;transition:background-color .2s,border-color .2s,opacity .2s}
+.ic svg{width:18px;height:18px}
+.ic--glass{background:#fff;border:1px solid var(--line-2)}
+@media (hover:hover){.ic--glass:hover{border-color:var(--ink)}}
+.ic[aria-disabled="true"]{opacity:.35;pointer-events:none}
+/* Navigation */
+.nav{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 auto 0;z-index:60;padding-inline:var(--pad);pointer-events:none}
+.nav-pill{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:var(--w);height:var(--nav-h);margin-inline:auto;padding:0 10px 0 14px;border-radius:999px;pointer-events:auto}
+.nav-glass{position:absolute;inset:0;border-radius:inherit;background:rgba(18,22,28,.94);-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 34px -16px rgba(0,0,0,.6);transition:background-color .25s;pointer-events:none}
+.nav.is-scrolled .nav-glass{background:rgba(13,17,21,.98)}
+.brand{position:relative;display:flex;align-items:center;gap:10px;color:#fff;font:700 15px/1 var(--sans);letter-spacing:.22em}
+.brand .logo-mark{width:34px;height:34px;flex:none;object-fit:contain}
+.links{position:relative;display:flex;align-items:center;gap:2px}
+.nav-link{position:relative;display:inline-flex;align-items:center;padding:11px 13px;border-radius:999px;font:500 14px/1 var(--sans);color:#cfd3d9;transition:background-color .2s,color .2s}
+@media (hover:hover){.nav-link:hover{background:rgba(255,255,255,.12);color:#fff}}
+.links .btn{margin-left:6px}
+.caret{width:14px;height:14px;margin-left:5px;transition:transform .2s}
+.dd{position:relative}
+.dd.open .caret{transform:rotate(180deg)}
+.dd-menu{position:absolute;top:calc(100% + 14px);right:0;width:max-content;min-width:250px;max-height:min(72vh,560px);overflow-y:auto;padding:8px;border-radius:20px;background:rgba(16,20,25,.97);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px -20px rgba(0,0,0,.7);display:none}
+.dd.open .dd-menu{display:block}
+.dd-menu button{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border-radius:12px;text-align:left;font:500 14px/1.25 var(--sans);color:#cfd3d9}
+.dd-menu .n{min-width:20px;font-size:12px;color:#7d8189;font-variant-numeric:tabular-nums}
+@media (hover:hover){.dd-menu button:hover{background:rgba(255,255,255,.1);color:#fff}}
+.burger{position:relative;display:none;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font:500 13px/1 var(--sans)}
+.nav :focus-visible{outline-color:#fff}
+/* Hero: dark, video on the right */
+.hero{position:relative;overflow:hidden;color:#fff;background:var(--dark);border-radius:0 0 clamp(26px,4vw,44px) clamp(26px,4vw,44px);padding:calc(var(--nav-h) + 12px + clamp(24px,4vw,56px)) 0 clamp(36px,5vw,64px)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px) 0 0/56px 56px;-webkit-mask-image:radial-gradient(70% 80% at 72% 45%,#000 5%,transparent 75%);mask-image:radial-gradient(70% 80% at 72% 45%,#000 5%,transparent 75%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:clamp(24px,4vw,64px);align-items:center;min-height:min(640px,calc(100svh - 140px))}
+.hero h1{font-size:clamp(36px,5vw,70px);line-height:1.04;letter-spacing:-.03em;color:#fff}
+.hero h1 span{display:block;color:#8d95a1;font-weight:500}
+.lede{max-width:44ch;margin:22px 0 30px;font-size:clamp(16px,1.35vw,18.5px);color:#9aa1ac}
+.lede b{font-weight:600;color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero :focus-visible{outline-color:#fff}
+.hero-media{position:relative;width:100%;aspect-ratio:4/3;background:var(--dark);contain:layout paint;}
+.hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover;background:var(--dark);-webkit-mask-image:radial-gradient(closest-side at 50% 50%,#000 78%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 50%,#000 78%,transparent 100%);pointer-events:none}
+/* Tools strip */
+.tools{padding-top:clamp(28px,4vw,44px); content-visibility:auto; contain-intrinsic-size:1px 120px;}
+.tools-in{display:flex;align-items:center;gap:22px;padding:12px 16px 12px 26px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -26px rgba(11,11,12,.25)}
+.tools-in>span{flex:none;font:500 13px/1 var(--sans);color:var(--mute)}
+.marquee{flex:1;min-width:0;overflow:hidden}
+.marquee.is-live{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.marquee-track{display:flex; will-change:transform; contain:layout paint;}
+.set{display:flex;flex-wrap:wrap;align-items:center;gap:12px 44px;padding-right:44px}
+.is-live .marquee-track{width:max-content;animation:marquee 30s linear infinite}
+.is-live .set{flex-wrap:nowrap}
+@keyframes marquee{to{transform:translate3d(-50%,0,0)}}
+.logo{display:grid;place-items:center;height:44px}
+/* Synchronized Fast Tools Color Animation */
+@keyframes colorPulse {
+0%, 100% { filter: grayscale(1) brightness(0.15); } /* Very dark/black */
+50% { filter: grayscale(0) brightness(1); } /* Full original color */
+}
+.is-live .logo img { width:34px; height:34px; animation: colorPulse 3s ease-in-out infinite; /* All logos pulse at the exact same time, twice as fast */ }
+/* Process */
+.process{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
+.steps{display:flex;flex-direction:column}
+.step{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;width:100%;padding:20px 0;text-align:left;border-top:1px solid var(--line);color:#9b9ba0;transition:color .25s}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step.on{color:var(--ink)}
+@media (hover:hover){.step:hover{color:var(--ink)}}
+.num{padding-top:5px;font:500 13px/1.9 var(--sans);font-variant-numeric:tabular-nums}
+.step strong{display:block;font:600 clamp(20px,2.1vw,26px)/1.25 var(--sans);letter-spacing:-.01em}
+.body{display:block}
+.d{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s var(--ease)}
+.step.on .d{grid-template-rows:1fr}
+.di{display:block;overflow:hidden;min-height:0}
+.dt{display:block;padding-top:8px;max-width:40ch;font-size:15px;line-height:1.55;color:var(--mute)}
+.stage{position:relative;aspect-ratio:4/3;border-radius:var(--r-xl);overflow:hidden;background:#0d0d0f;box-shadow:0 18px 42px -28px rgba(11,11,12,.32);touch-action:pan-y;isolation:isolate; contain:layout paint;}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s; contain:layout paint;}
+.slide:not(.on) { pointer-events:none; }
+.slide.on{opacity:1;visibility:visible;transition:opacity .35s ease,visibility 0s; will-change:opacity;}
+.slide img{width:100%;height:100%;object-fit:cover; content-visibility:auto;}
+.slide.idea{display:grid;place-items:center;padding:clamp(24px,5vw,56px);text-align:center;background:radial-gradient(80% 80% at 50% 0%,#232930 0%,#12161b 60%,#0d1115 100%)}
+.slide.idea p{position:relative;max-width:18ch;margin-inline:auto;font:500 clamp(24px,3.2vw,44px)/1.3 var(--serif);color:#fff}
+.cursor{display:inline-block;width:3px;height:.95em;margin-left:6px;vertical-align:-.12em;background:#fff}
+.slide.on .cursor{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.stage-ui{position:absolute;inset:auto 14px 14px 14px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:10px;pointer-events:none}
+.pill{display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;color:#fff;background:rgba(12,14,17,.6);border:1px solid rgba(255,255,255,.18);pointer-events:auto}
+.pill--count{height:44px;padding:0 16px;font:500 13px/1 var(--sans);letter-spacing:.1em;font-variant-numeric:tabular-nums}
+.pill .ic{width:38px;height:38px}
+@media (hover:hover){.pill .ic:hover{background:rgba(255,255,255,.18)}}
+.pill :focus-visible{outline-color:#fff;outline-offset:-2px}
+#pPlay .i-play{display:none}
+#pPlay.is-off .i-play{display:block}
+#pPlay.is-off .i-pause{display:none}
+/* Work */
+.work{border-top:1px solid var(--line); content-visibility:auto; contain-intrinsic-size:1px 700px;}
+.car{--edge:max(var(--pad),calc((100vw - var(--w)) / 2 + var(--pad)));container-type:inline-size}
+@supports (width:1cqw){.car{--edge:max(var(--pad),calc((100cqw - var(--w)) / 2 + var(--pad)))}}
+.car-nav{display:flex;gap:10px}
+.track{display:flex;gap:clamp(14px,2vw,22px);padding:6px var(--edge) 24px;scroll-padding-inline:var(--edge);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline-offset:-6px}
+.track.is-drag{scroll-snap-type:none;cursor:grabbing;user-select:none;-webkit-user-select:none}
+.w-card{flex:0 0 clamp(264px,29vw,372px);display:flex;flex-direction:column;padding:10px;border-radius:24px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);box-shadow:0 16px 36px -24px rgba(11,11,12,.3)}
+.w-card .m{aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#101012; contain:layout paint;}
+.w-card img,.w-card video{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
+.w-card .cap2{padding:16px 8px 8px}
+.w-card h3{font:600 17px/1.3 var(--sans);letter-spacing:-.01em}
+.w-card p{margin-top:6px;font-size:14px;line-height:1.5;color:var(--mute)}
+/* Standards */
+.std{border-top:1px solid var(--line); content-visibility:auto; contain-intrinsic-size:1px 700px;}
+.std-group{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(20px,5vw,72px);padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.std-group:first-of-type{border-top:0;padding-top:0}
+.std-intro h3{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+.std-intro p{max-width:38ch;margin-top:12px;font-size:15px;color:var(--mute)}
+.std-list{display:flex;flex-direction:column;gap:10px;min-width:0}
+.std-item{border-radius:20px;background:#fff;border:1px solid var(--line);scroll-margin-top:110px}
+.std-item summary{display:grid;grid-template-columns:30px minmax(0,1fr) auto 20px;gap:4px 14px;align-items:center;min-height:68px;padding:14px 20px;cursor:pointer;list-style:none}
+.std-item summary::-webkit-details-marker{display:none}
+.std-item .n2{font:500 13px/1 var(--sans);color:#9b9ba0;font-variant-numeric:tabular-nums}
+.sm{display:block;min-width:0}
+.code{display:block;font:700 17px/1.25 var(--sans);letter-spacing:-.005em}
+.ttl{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:var(--mute)}
+.ed{padding:6px 12px;border-radius:999px;background:rgba(11,11,12,.06);font:500 12px/1 var(--sans);color:var(--ink-2);white-space:nowrap}
+.chev{width:18px;height:18px;color:var(--mute);transition:transform .25s}
+.std-item[open] .chev{transform:rotate(180deg)}
+.std-body{padding:0 22px 22px 64px;font-size:15px;line-height:1.7;color:var(--ink-2)}
+.std-body p+p{margin-top:10px}
+.std-body b{font-weight:600;color:var(--ink)}
+.std-note{max-width:78ch;margin-top:12px;font-size:13.5px;line-height:1.65;color:var(--mute)}
+/* Contact */
+.cta-wrap{padding-bottom:var(--sec); content-visibility:auto; contain-intrinsic-size:1px 700px;}
+.cta{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:clamp(28px,6vw,68px);color:#fff;background:var(--dark);border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 55px -34px rgba(11,11,12,.42)}
+.cta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy vid" "form vid";gap:28px clamp(28px,5vw,64px);align-items:center}
+.cta-copy{grid-area:copy}
+.cta h2{margin-bottom:14px;font-size:clamp(32px,4.2vw,56px)}
+.lead{max-width:38ch;font-size:clamp(16px,1.5vw,18px);color:#a3a9b3}
+.cta-media{grid-area:vid;position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-lg);background:#080a0d;border:1px solid rgba(255,255,255,.1); contain:layout paint;}
+.cta-media video,.cta-media img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.form{grid-area:form;display:grid;gap:12px;align-self:start;color-scheme:dark}
+.form input,.form select,.form textarea{width:100%;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);font-size:16px;color:#fff;transition:border-color .2s,background-color .2s}
+.form select option{color:#111;background:#fff}
+.form ::placeholder{color:#8b9099}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.09)}
+.form input:-webkit-autofill{-webkit-text-fill-color:#fff;caret-color:#fff;box-shadow:0 0 0 1000px #1a1f25 inset}
+.form textarea{min-height:120px;resize:vertical}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{background:#fff;color:#000;border-color:#fff;min-height:50px;border-radius:14px}
+@media (hover:hover){.form .btn:hover{background:transparent;color:#fff}}
+.form small{font-size:13px;color:#8b9099}
+.cta :focus-visible,footer :focus-visible{outline-color:#fff}
+/* Footer */
+footer{padding:clamp(56px,8vw,88px) 0 28px;background:#07090b;border-top:1px solid #1c1f23;color:#fff; content-visibility:auto; contain-intrinsic-size:1px 700px;}
+.f-grid{display:grid;grid-template-columns:1.15fr .8fr 1fr 1.5fr;gap:clamp(28px,4vw,52px);margin-bottom:clamp(36px,5vw,64px)}
+.f-brand-top{display:flex;align-items:center;gap:12px;margin-bottom:18px;font:700 20px/1 var(--sans);letter-spacing:.24em}
+.f-brand-top .logo-mark{width:40px;height:40px;object-fit:contain}
+.f-brand p{max-width:30ch;font-size:14px;color:#8b9099}
+.f-brand .f-links{margin-top:20px}
+.f-col h4{margin-bottom:14px;font:600 14px/1 var(--sans)}
+.f-col a,.f-col button,.f-col address{display:block;padding:0;text-align:left;font-size:14px;line-height:2.05;color:#8b9099;transition:color .2s}
+.f-col button .n{display:inline-block;min-width:26px;font-size:12px;color:#5c6068;font-variant-numeric:tabular-nums}
+.f-std{columns:2;column-gap:20px}
+.f-std button{break-inside:avoid}
+@media (hover:hover){.f-col a:hover,.f-col button:hover,.f-bar a:hover{color:#fff}}
+.f-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding-top:24px;border-top:1px solid #1c1f23;font-size:13px;line-height:1.6;color:#8b9099}
+.f-bar p{max-width:70ch}
+/* Overlays */
+.ov{position:fixed;inset:0;z-index:100;display:none;background:rgba(4,5,6,.7)}
+.ov.on{display:flex;animation:fade .2s ease}
+@keyframes fade{from{opacity:0}}
+.ov--drawer{justify-content:flex-end}
+.ov--ctr{align-items:center;justify-content:center;padding:20px}
+.x{position:absolute;top:16px;right:16px;z-index:6;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;font-size:24px;line-height:1;color:#fff;background:rgba(24,28,33,.85);border:1px solid rgba(255,255,255,.22);transition:background-color .2s}
+@media (hover:hover){.x:hover{background:rgba(60,64,70,.95)}}
+.ov :focus-visible{outline-color:#fff}
+.sheet{position:relative;display:grid;grid-template-columns:250px minmax(0,1fr);width:min(1060px,94vw);height:100%;overflow:hidden;background:#0c0e10;border-left:1px solid rgba(255,255,255,.14);border-radius:28px 0 0 28px;animation:slide .3s var(--ease)}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.dn{display:flex;flex-direction:column;gap:2px;padding:24px 12px;overflow-y:auto;background:rgba(255,255,255,.035);border-right:1px solid rgba(255,255,255,.08)}
+.dn h4{padding:16px 14px 8px;font:500 12px/1 var(--sans);color:#85898f}
+.dn h4:first-child{padding-top:6px}
+.dn button{display:block;width:100%;padding:12px 14px;border-radius:12px;text-align:left;font:500 14.5px/1.3 var(--sans);color:#a4a8ae;transition:background-color .2s,color .2s}
+.dn button[aria-current="true"]{background:rgba(255,255,255,.11);color:#fff}
+@media (hover:hover){.dn button:hover{background:rgba(255,255,255,.07);color:#fff}}
+.pp{overflow-y:auto;background:#fff;color:#111;-webkit-overflow-scrolling:touch}
+.ph{position:relative;overflow:hidden;padding:clamp(30px,5vw,50px) clamp(22px,5vw,56px) clamp(34px,5vw,54px);color:#fff;background:radial-gradient(60% 120% at 92% 0%,#2f343a 0%,#0d1115 58%),#0d1115}
+.ph>*{position:relative;z-index:1}
+.ph small{display:block;font:500 11px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:#b8bcc2}
+.ph small+small{margin-top:20px}
+.ph h2{max-width:14ch;margin-top:20px;font:500 clamp(34px,5vw,58px)/1.05 var(--serif);letter-spacing:-.01em;color:#fff}
+.ph em{display:block;margin-top:12px;font:italic 400 clamp(15px,1.8vw,19px)/1.4 var(--serif);color:#b4b8be}
+.pbody{padding:clamp(24px,4vw,38px) clamp(22px,5vw,56px) clamp(34px,5vw,56px)}
+.lbl{font:500 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#8a8a90}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-bottom:22px;border-bottom:1px solid #e3e3e6}
+.dgrid strong{display:block;margin-top:12px;font:500 22px/1.2 var(--serif);overflow-wrap:anywhere}
+.dgrid span{display:block;margin-top:4px;font-size:12.5px;color:#8a8a90}
+.dlead{margin-top:24px;font-size:15px;line-height:1.7;color:#222}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:12.5px;color:#6b6b72}
+.sched{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;overflow:hidden;border-radius:18px;color:#fff;background:linear-gradient(135deg,#0d1115 20%,#2c3036)}
+.sched>div{padding:22px 22px 24px;border-left:1px solid rgba(255,255,255,.18)}
+.sched>div:first-child{border-left:0}
+.sched i{display:block;font:400 28px/1 var(--serif);font-style:normal;color:#9d9da3}
+.sched b{display:block;margin-top:18px;font:600 12.5px/1.3 var(--sans)}
+.sched strong{display:block;margin-top:8px;font:500 32px/1.1 var(--serif)}
+.sched p{margin-top:14px;font-size:12px;line-height:1.6;color:#b0b0b6}
+.terms{margin-top:34px}
+.term{display:grid;grid-template-columns:58px minmax(0,1fr);gap:6px;padding:18px 0;border-top:1px solid #e6e6e9}
+.term:last-child{border-bottom:1px solid #e6e6e9}
+.term i{font:400 26px/1 var(--serif);font-style:normal;color:#b0b0b6}
+.term h3{font:600 14.5px/1.35 var(--sans);letter-spacing:0;color:#0b0b0c}
+.term p{margin-top:6px;font-size:14px;line-height:1.7;color:#55555c}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.sign>div{padding-top:8px}
+.sign .line{height:38px;margin-top:10px;border-bottom:1px solid #111;font:italic 400 24px/38px var(--serif)}
+.sign small{display:block;margin-top:8px;font-size:12px;color:#8a8a90}
+.pnote{margin-top:26px;font-size:13px;line-height:1.7;color:#6b6b72}
+.pnote a{color:#111;text-decoration:underline;text-underline-offset:3px}
+.card{position:relative;display:flex;align-items:center;gap:clamp(24px,4vw,48px);width:min(720px,100%);padding:clamp(28px,5vw,56px);color:#fff;border-radius:26px;background:linear-gradient(160deg,#272b31,#0d1115);border:1px solid rgba(255,255,255,.14);box-shadow:0 50px 120px -20px rgba(0,0,0,.85);animation:pop .24s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}}
+.card img{flex:none;width:200px;height:200px;border-radius:24px;object-fit:cover;border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.card h2{margin-bottom:14px;font-size:clamp(28px,3.4vw,36px);color:#fff}
+.card p{margin-bottom:22px;font-size:16px;line-height:1.7;color:#c0c3c8}
+.soc{display:flex;gap:22px;font:500 14px/1 var(--sans)}
+.soc a{padding-bottom:3px;border-bottom:1px solid rgba(255,255,255,.25);color:#fff;transition:border-color .2s}
+@media (hover:hover){.soc a:hover{border-color:#fff}}
+/* Responsive */
+@media (max-width:1100px){.nav-link{padding:11px 10px}.std-group{grid-template-columns:1fr}}
+@media (max-width:960px){
+.burger{display:inline-flex}
+.links{position:absolute;top:calc(100% + 10px);left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;max-height:calc(100svh - 110px);overflow-y:auto;padding:10px;border-radius:24px;background:rgba(14,18,22,.98);border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.links.open{display:flex}
+.nav-link{width:100%;min-height:50px;padding:0 16px;border-radius:14px;font-size:15px;justify-content:space-between}
+.links .btn{margin:8px 0 0;min-height:52px}
+.dd-menu{position:static;width:auto;min-width:0;max-height:none;padding:0 0 6px 8px;border:0;background:none;box-shadow:none}
+.dd-menu button{min-height:46px}
+.hero-grid{grid-template-columns:1fr;row-gap:20px;min-height:0}
+.hero-media{max-width:640px;margin-inline:auto}
+.process{grid-template-columns:1fr;gap:28px}
+.stage{order:-1}
+.step{padding:16px 0}
+.cta-grid{grid-template-columns:1fr;grid-template-areas:"copy" "vid" "form"}
+.f-grid{grid-template-columns:1fr 1fr}
+.f-brand,.f-std-col{grid-column:1/-1}
+.ov--drawer{justify-content:stretch}
+.sheet{width:100%;grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);border:0;border-radius:0}
+.dn{flex-direction:row;gap:6px;padding:12px 64px 12px 12px;overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}
+.dn h4{display:none}
+.dn button{width:auto;flex:none;white-space:nowrap;min-height:44px;border:1px solid rgba(255,255,255,.12)}
+.dgrid,.sign{grid-template-columns:1fr}
+.sched{grid-template-columns:1fr}
+.sched>div{border-left:0;border-top:1px solid rgba(255,255,255,.18)}
+.sched>div:first-child{border-top:0}
+.card{flex-direction:column;text-align:center}
+.card img{width:150px;height:150px}
+.soc{justify-content:center}
+/* Make Engineering Standards 'merged' like a single block on mobile */
+.std-list { background: #fff; border: 1px solid var(--line); border-radius: 20px; gap: 0; }
+.std-item { border: none; border-radius: 0; border-bottom: 1px solid var(--line); }
+.std-item:last-child { border-bottom: none; }
+}
+@media (max-width:640px){
+.hero{padding-top:calc(var(--nav-h) + 12px + 28px)}
+.std-item summary{grid-template-columns:26px minmax(0,1fr) 20px;padding:14px 16px}
+.std-item .ed{grid-column:2;grid-row:2;justify-self:start;margin-top:8px}
+.std-item .chev{grid-column:3;grid-row:1}
+.std-body{padding:0 16px 20px}
+.w-card{flex-basis:78vw}
+.tools-in{flex-direction:column;align-items:stretch;gap:12px;padding:16px;border-radius:26px}
+.form .two{grid-template-columns:1fr}
+.pill--count{padding:0 12px}
+.stage-ui{inset:auto 10px 10px 10px}
+.sec-head{align-items:flex-start}
+.acts .btn{flex:1}
+.term{grid-template-columns:44px minmax(0,1fr)}
+}
+@media (max-width:400px){.f-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.is-live .marquee-track{animation:none}
+.cursor{animation:none!important}
+.is-live .logo img {animation:none !important; filter:none !important;}
+}
+.is-live .logo img{will-change:filter;transform:translateZ(0)}.slide,.w-card,.hero-media video,.cta-media video{backface-visibility:hidden;transform:translateZ(0)}.stage,.track{contain:layout paint}
+
+/* NVISCO refinements: floating glass navigation, restrained icon accents and reliable IPC rows */
+.nav-pill{transition:max-width .28s ease,transform .28s ease,filter .28s ease}
+.nav-glass{
+  -webkit-backdrop-filter:blur(10px) saturate(135%);
+  backdrop-filter:blur(10px) saturate(135%);
+  transition:background .28s ease,border-color .28s ease,box-shadow .28s ease,backdrop-filter .28s ease;
+}
+.nav.is-scrolled .nav-pill{max-width:min(1160px,calc(100% - 24px));transform:translateY(2px)}
+.nav.is-scrolled .nav-glass{
+  background:rgba(13,17,21,.70);
+  -webkit-backdrop-filter:blur(22px) saturate(165%);
+  backdrop-filter:blur(22px) saturate(165%);
+  border-color:rgba(255,255,255,.20);
+  box-shadow:0 18px 48px -20px rgba(0,0,0,.78),inset 0 1px 0 rgba(255,255,255,.09);
+}
+.nav-link svg,.nav-link .caret,.nav-link .icon,.f-col svg,.std-item .chev{
+  transition:color .22s ease,stroke .22s ease,transform .22s ease,opacity .22s ease;
+}
+@media(hover:hover){
+  .nav-link:hover svg,.nav-link:hover .caret{color:#c5ad7a}
+  .f-col a:hover,.f-col button:hover{color:#d7c49b}
+  .f-col a:hover svg,.f-col button:hover svg{color:#c5ad7a}
+  .std-item summary:hover .chev{color:#9d8658}
+}
+.std-item summary{user-select:none;-webkit-tap-highlight-color:transparent}
+.std-item summary>*{pointer-events:none}
+.std-item summary:focus-visible{outline:2px solid #a58b5a;outline-offset:3px;border-radius:14px}
+.std-item[open]{border-color:rgba(165,139,90,.42);box-shadow:0 12px 28px -24px rgba(0,0,0,.3)}
+.join-link{white-space:nowrap}
+@media(max-width:960px){
+  .join-link{justify-content:flex-start;width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  .nav-pill,.nav-glass,.nav-link svg,.nav-link .caret,.std-item .chev{transition:none!important}
+}
+
+
+/* NVISCO refinement: premium steel / charcoal / restrained copper */
+:root{
+  --nvisco-accent:#d58a58;
+  --nvisco-steel:#aeb8c0;
+  --nvisco-charcoal:#0b0e11;
+}
+:focus-visible{outline-color:var(--nvisco-accent)!important}
+a:hover,.nav-link:hover,.f-col a:hover,.f-col button:hover{color:var(--nvisco-accent)!important}
+.btn:hover,.pack-btn:hover{border-color:var(--nvisco-accent)!important}
+.nav.is-scrolled .nav-pill{
+  border-radius:999px!important;
+  background:rgba(12,16,20,.68)!important;
+  border:1px solid rgba(210,220,228,.22)!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.10)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(150%)!important;
+  backdrop-filter:blur(22px) saturate(150%)!important;
+}
+/* Standards are available from the Standards menu and footer, not as a homepage section. */
+#standards{display:none!important}
+/* Give partner/tool marks colour without turning the page into a rainbow. */
+.is-live .logo img{animation:nviscoLogoTint 12s ease-in-out infinite alternate!important;filter:saturate(1.4) contrast(1.05)!important;opacity:.94!important}
+.logo img{
+  opacity:.94!important;
+  filter:grayscale(.08) saturate(1.45) contrast(1.04)!important;
+  animation:nviscoLogoTint 12s ease-in-out infinite alternate;
+  transition:filter .3s ease,opacity .3s ease,transform .3s ease;
+}
+.logo:nth-child(3n) img{animation-delay:-3s}
+.logo:nth-child(3n + 1) img{animation-delay:-7s}
+@keyframes nviscoLogoTint{
+  0%{filter:grayscale(.12) saturate(1.15) hue-rotate(-8deg) contrast(1.04)}
+  50%{filter:grayscale(0) saturate(1.5) hue-rotate(8deg) contrast(1.08)}
+  100%{filter:grayscale(.05) saturate(1.25) hue-rotate(22deg) contrast(1.05)}
+}
+@media(hover:hover){.logo:hover img{filter:grayscale(0) saturate(1.8) brightness(1.12)!important;transform:translateY(-2px)}}
+/* Video cut-outs: contain the subject and use screen blending to suppress black matte. */
+.hero-media,.cta-media{background:transparent!important;overflow:hidden}
+.hero-media video,.hero-media img,.cta-media video,.cta-media img{
+  background:transparent!important;
+  object-fit:contain!important;
+  mix-blend-mode:screen!important;
+  filter:contrast(1.08) brightness(1.12)!important;
+}
+/* Standards detail viewer */
+.ipc-overlay{
+  position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;
+  padding:clamp(12px,3vw,32px);background:rgba(0,0,0,.78);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)
+}
+.ipc-overlay.is-open{display:flex}
+.ipc-panel{
+  width:min(980px,100%);max-height:min(86vh,900px);overflow:auto;position:relative;
+  color:#edf1f3;background:linear-gradient(145deg,#171d22,#090d11 72%);
+  border:1px solid rgba(190,205,216,.22);border-radius:22px;
+  box-shadow:0 30px 100px rgba(0,0,0,.65)
+}
+.ipc-top{
+  position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  gap:20px;padding:20px 24px;background:rgba(14,19,23,.9);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(255,255,255,.12)
+}
+.ipc-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#d58a58;font-weight:700}
+.ipc-close{
+  width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.2);
+  background:rgba(255,255,255,.06);color:#fff;font-size:23px;cursor:pointer
+}
+.ipc-content{padding:clamp(22px,4vw,42px)}
+.ipc-content h2{font-size:clamp(30px,5vw,52px);line-height:1.05;letter-spacing:-.045em;margin:0 0 12px}
+.ipc-content .ipc-edition{color:#d58a58;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:22px}
+.ipc-content .ipc-description{font-size:16px;line-height:1.8;color:#c4cdd3;max-width:72ch}
+.ipc-content .ipc-usage{margin-top:22px;padding:20px;border-left:2px solid #d58a58;background:rgba(255,255,255,.045);border-radius:0 12px 12px 0;line-height:1.8;color:#e0e6e9}
+.ipc-content .ipc-usage b{color:#e8a477}
+.ipc-switcher{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 24px}
+.ipc-switcher button{
+  border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.045);
+  color:#c5cdd2;border-radius:999px;padding:9px 12px;font-size:11px;cursor:pointer
+}
+.ipc-switcher button[aria-current=true]{background:rgba(213,138,88,.16);border-color:#d58a58;color:#fff}
+@media(max-width:640px){
+ .ipc-overlay{padding:8px}.ipc-panel{max-height:92vh;border-radius:16px}
+ .ipc-top{padding:15px 17px}.ipc-switcher{padding:0 17px 18px}
+}
+@media(prefers-reduced-motion:reduce){.logo img{animation:none!important}}
+
+</style>
+<style id="nv-add">
+.nv-sec{border-top:1px solid var(--line)}
+.nv-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.nv-copy p{max-width:52ch;margin-top:14px;font-size:clamp(15px,1.3vw,17px);color:var(--mute)}
+.nv-copy .nv-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.nv-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.nv-card .nv-bar{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;background:var(--dark);color:#e8e8ea;font-size:13px;font-weight:500}
+.nv-card .nv-bar span:last-child{color:#9aa0a8}
+.nv-list{list-style:none;margin:0;padding:0}
+.nv-list li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 12px;padding:15px 20px;border-bottom:1px solid var(--line)}
+.nv-list li:last-child{border-bottom:0}
+.nv-list .k{font:500 13px/1.5 var(--sans);color:#9b9ba0;font-variant-numeric:tabular-nums}
+.nv-list b{display:block;font-weight:600;font-size:15px}
+.nv-list span.d{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+@media (max-width:900px){.nv-grid{grid-template-columns:1fr}}
+.std-group.pack .std-list{display:none}
+.std-group.pack.open .std-list{display:flex}
+.pack-btn{display:inline-flex;align-items:center;gap:10px;margin-top:18px;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:#fff;color:var(--ink);font:600 14px/1 var(--sans);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+@media (hover:hover){.pack-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}}
+.pack-btn svg{width:16px;height:16px;transition:transform .25s}
+.std-group.open .pack-btn svg{transform:rotate(180deg)}
+.std-group.pack{padding-block:clamp(22px,3vw,34px)}
+</style>
+<style id="nv-design">
+/* Nvisco design layer: plain black and white, editorial type, square edges */
+:root{--serif:'Instrument Serif','Times New Roman',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--paper:#fff;--ink:#0a0a0a;--ink-2:#2a2a2a;--mute:#5c5c5c;--line:rgba(0,0,0,.14);--line-2:rgba(0,0,0,.3);--r-xl:2px;--r-lg:2px;--sec:clamp(84px,10vw,144px);--nav-h:68px;--dark:#0a0a0a}
+body{background:#fff;font-weight:400;counter-reset:sec}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.02}
+.btn{border-radius:2px;min-height:48px;padding:0 26px;letter-spacing:.01em}
+.btn--lt{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
+@media (hover:hover){.btn--lt:hover{background:#fff;color:#0a0a0a}}
+.btn--dim{background:transparent;color:#0a0a0a;border-color:#0a0a0a}
+@media (hover:hover){.btn--dim:hover{background:#0a0a0a;color:#fff;border-color:#0a0a0a}}
+.ic,.ic--glass{border-radius:2px}
+.ic--glass{background:#fff;border:1px solid #0a0a0a}
+@media (hover:hover){.ic--glass:hover{background:#0a0a0a;color:#fff}}
+/* navigation: a plain white bar */
+.nav{inset:0 0 auto 0;padding:0}
+.nav-pill{max-width:none;height:var(--nav-h);padding:0 var(--pad);border-radius:0}
+.nav-glass,.nav.is-scrolled .nav-glass{border-radius:0;background:rgba(255,255,255,.97);border:0;border-bottom:1px solid var(--line);box-shadow:none}
+.brand{color:#0a0a0a;gap:12px;font:700 14px/1 var(--sans);letter-spacing:.26em}
+.brand .logo-mark{width:auto;height:24px}
+.nav-link{color:#0a0a0a;border-radius:2px;font:500 14px/1 var(--sans)}
+@media (hover:hover){.nav-link:hover{background:#f0f0f0;color:#0a0a0a}}
+.links .btn{margin-left:10px}
+.dd-menu{border-radius:2px;background:#fff;border:1px solid #0a0a0a;box-shadow:none}
+.dd-menu button{border-radius:2px;color:#0a0a0a}
+.dd-menu .n{color:#8a8a8a}
+@media (hover:hover){.dd-menu button:hover{background:#0a0a0a;color:#fff}.dd-menu button:hover .n{color:#bbb}}
+.burger{border-radius:2px;border:1px solid #0a0a0a;background:#fff;color:#0a0a0a}
+.nav :focus-visible{outline-color:#0a0a0a}
+/* hero */
+.hero{background:#fff;color:#0a0a0a;border-radius:0;padding:calc(var(--nav-h) + clamp(36px,6vw,84px)) 0 clamp(48px,6vw,88px);border-bottom:1px solid var(--line)}
+.hero::before{display:none}
+.hero-grid{align-items:start;min-height:0;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.eyebrow{display:block;margin-bottom:22px;font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-size:clamp(44px,5.6vw,88px);line-height:.98;letter-spacing:-.025em;color:#0a0a0a}
+.hero h1 span{display:block;margin-top:.04em;color:#0a0a0a;font-style:italic;font-weight:400}
+.lede{max-width:46ch;margin:30px 0 34px;font-size:clamp(16px,1.3vw,18px);color:var(--mute)}
+.lede b{color:#0a0a0a}
+.hero :focus-visible{outline-color:#0a0a0a}
+.facts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(32px,4vw,52px);border-top:1px solid #0a0a0a}
+.facts3 div{padding:16px 18px 0 0;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.facts3 b{display:block;margin-bottom:6px;font:400 clamp(26px,2.6vw,34px)/1 var(--serif);color:#0a0a0a}
+.hero-media{aspect-ratio:1/1;background:#0a0a0a;border:1px solid #0a0a0a}
+.hero-media video,.hero-media img{-webkit-mask-image:none;mask-image:none;background:#0a0a0a;object-fit:cover}
+/* tools strip */
+.tools{padding-top:0}
+.tools-in{border-radius:0;border:0;border-bottom:1px solid var(--line);box-shadow:none;padding:22px 0;background:transparent}
+.tools-in>span{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+/* section heads */
+.sec-head h2{font-size:clamp(40px,5.6vw,80px);line-height:.98}
+.sec-head h2::before{counter-increment:sec;content:"0" counter(sec);display:block;margin-bottom:18px;font:600 12px/1 var(--sans);letter-spacing:.22em;color:var(--mute)}
+.sec-sub{font-size:clamp(15px,1.3vw,17px);color:var(--mute)}
+/* process */
+.process{align-items:start}
+.step{padding:24px 0;border-top:1px solid #0a0a0a;color:#9a9a9a}
+.step:last-child{border-bottom:1px solid #0a0a0a}
+.step strong{font:400 clamp(26px,2.8vw,38px)/1.1 var(--serif);letter-spacing:-.01em}
+.num{padding-top:9px;font:600 12px/1.9 var(--sans);letter-spacing:.12em}
+.dt{font-size:15px}
+.stage{border-radius:0;box-shadow:none;border:1px solid #0a0a0a;background:#0a0a0a}
+.slide.idea{background:#0a0a0a}
+.slide.idea p{font:400 clamp(28px,3.6vw,52px)/1.2 var(--serif);font-style:italic}
+.pill{border-radius:2px;background:rgba(0,0,0,.72);border-color:rgba(255,255,255,.3)}
+.pill .ic{border-radius:2px}
+/* work */
+.work{border-top:1px solid #0a0a0a}
+.w-card{padding:0;border-radius:0;border:1px solid #0a0a0a;box-shadow:none;background:#fff}
+.w-card .m{border-radius:0;border-bottom:1px solid #0a0a0a;background:#0a0a0a}
+.w-card .cap2{padding:18px 18px 22px}
+.w-card h3{font:400 24px/1.1 var(--serif)}
+.w-card p{font-size:14px}
+/* standards */
+.std{border-top:1px solid #0a0a0a}
+.std-group{border-top:1px solid #0a0a0a}
+.std-intro h3{font-size:clamp(30px,3.2vw,44px)}
+.std-list{gap:0;border-top:1px solid #0a0a0a}
+.std-item{border-radius:0;border:0;border-bottom:1px solid #0a0a0a;background:transparent}
+.std-item summary{min-height:76px;padding:16px 4px}
+.code{font:400 24px/1.15 var(--serif)}
+.ed{border-radius:0;background:transparent;border:1px solid #0a0a0a;color:#0a0a0a;font-weight:600;font-size:11.5px;letter-spacing:.04em}
+.std-body{padding:0 8px 24px 52px}
+.pack-btn{border-radius:2px;border-color:#0a0a0a;background:#fff;color:#0a0a0a}
+@media (hover:hover){.pack-btn:hover{background:#0a0a0a;color:#fff}}
+/* contact */
+.cta{border-radius:0;background:#0a0a0a;border:0;box-shadow:none;padding:clamp(32px,6vw,80px)}
+.cta h2{font-size:clamp(44px,6vw,92px);line-height:.96}
+.cta-media{border-radius:0;border-color:#333}
+.form input,.form select,.form textarea{border-radius:0;background:transparent;border:0;border-bottom:1px solid #6a6a6a;padding:14px 0}
+.form input:focus,.form select:focus,.form textarea:focus{background:transparent;border-bottom-color:#fff}
+.form .btn{border-radius:2px}
+/* footer */
+footer{background:#fff;color:#0a0a0a;border-top:1px solid #0a0a0a}
+.f-brand-top{font:700 16px/1 var(--sans);letter-spacing:.26em}
+.f-brand-top .logo-mark{width:auto;height:30px}
+.f-brand p,.f-col a,.f-col button,.f-col address,.f-bar{color:var(--mute)}
+.f-col h4{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#0a0a0a}
+@media (hover:hover){.f-col a:hover,.f-col button:hover,.f-bar a:hover{color:#0a0a0a}}
+.f-bar{border-top:1px solid var(--line)}
+footer :focus-visible{outline-color:#0a0a0a}
+.f-col button .n{color:#9a9a9a}
+/* team section */
+.nv-sec{border-top:1px solid #0a0a0a}
+.nv-card{border-radius:0;border:1px solid #0a0a0a}
+.nv-card .nv-bar{background:#0a0a0a}
+.pack-btn{font-weight:600}
+/* phone menu */
+@media (max-width:960px){
+.hero-grid{grid-template-columns:1fr}
+.links{background:#fff;border:1px solid #0a0a0a;border-radius:0;box-shadow:none;padding:8px}
+.nav-link{border-radius:0}
+.links .btn{margin:8px 0 0}
+.facts3{grid-template-columns:1fr}
+.facts3 div{padding:14px 0;border-bottom:1px solid var(--line)}
+.std-list{border:0;border-top:1px solid #0a0a0a;border-radius:0;background:transparent}
+.std-item{border-bottom:1px solid #0a0a0a}
+.std-item:last-child{border-bottom:1px solid #0a0a0a}
+}
+@media (max-width:640px){.hero h1{font-size:clamp(42px,13vw,64px)}.std-body{padding:0 4px 20px}}
+
+</style>
+
+<style id="nv-final-polish">
+/* Team application */
+.join-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,6vw,84px);align-items:start}
+.join-intro{position:sticky;top:100px;align-self:start}
+.join-kicker{font:700 11px/1 var(--sans);letter-spacing:.2em;color:#777}
+.join-intro h3{font:400 clamp(34px,4vw,54px)/1.02 var(--serif);margin-top:18px}
+.join-intro>p{max-width:42ch;margin-top:18px;color:var(--mute);font-size:15px}
+.join-criteria{margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+.join-criteria strong{font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.join-criteria ul{margin-top:14px;display:grid;gap:12px}
+.join-criteria li{position:relative;padding-left:22px;color:#444;font-size:14px}
+.join-criteria li:before{content:"✓";position:absolute;left:0;top:0;color:#111;font-weight:700}
+.join-intro .join-small{font-size:13px;color:#777}
+.join-form{min-width:0;background:#f5f5f5;border:1px solid #111;box-shadow:0 18px 50px -36px rgba(0,0,0,.45);font-family:'Segoe UI',Arial,sans-serif;color:#171717}
+.join-windowbar{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;background:#111;color:#fff;font:600 12px/1.2 'Segoe UI',Arial,sans-serif}
+.join-window-icon{display:grid;place-items:center;width:22px;height:22px;background:#fff;color:#111;font-weight:800}
+.join-window-controls{margin-left:auto;letter-spacing:.22em;color:#ddd}
+.join-form-inner{padding:clamp(18px,3vw,30px)}
+.join-form-head{padding-bottom:18px;border-bottom:1px solid #d2d2d2;margin-bottom:20px}
+.join-form-head>span{font-size:10px;font-weight:700;letter-spacing:.18em;color:#666}
+.join-form-head h3{font:600 25px/1.2 'Segoe UI',Arial,sans-serif;margin-top:8px}
+.join-form-head p{margin-top:5px;color:#666;font-size:12px}
+.join-fields{display:grid;grid-template-columns:1fr 1fr;gap:17px 16px}
+.join-fields label{display:grid;gap:7px;min-width:0;font:600 13px/1.35 'Segoe UI',Arial,sans-serif}
+.join-fields input,.join-fields select,.join-fields textarea{width:100%;min-width:0;border:1px solid #bcbcbc;border-radius:3px;background:#fff;padding:12px 13px;color:#171717;font:400 14px/1.45 'Segoe UI',Arial,sans-serif;box-shadow:inset 0 1px 2px rgba(0,0,0,.04)}
+.join-fields input:focus,.join-fields select:focus,.join-fields textarea:focus{outline:2px solid #333;outline-offset:1px;border-color:#333}
+.join-fields textarea{resize:vertical;min-height:86px}
+.join-fields .join-full{grid-column:1/-1}
+.join-consent{display:flex;align-items:flex-start;gap:10px;margin-top:20px;color:#555;font:400 12px/1.5 'Segoe UI',Arial,sans-serif}
+.join-consent input{width:16px;height:16px;flex:none;margin-top:1px;accent-color:#111}
+.join-submit{width:100%;margin-top:20px;justify-content:space-between;border-radius:3px;min-height:48px;background:#111;color:#fff;border-color:#111}
+.join-footnote{margin-top:12px;color:#777;font:400 11.5px/1.55 'Segoe UI',Arial,sans-serif}
+.join-footnote a{text-decoration:underline;text-underline-offset:2px;color:#111}
+.join-status{margin-top:8px;font-size:12px;color:#333}
+.f-bar{justify-content:flex-start}
+.f-bar p{display:none}
+@media(max-width:900px){
+ .join-layout{grid-template-columns:1fr;gap:30px}
+ .join-intro{position:static}
+ .join-criteria ul{grid-template-columns:1fr 1fr;column-gap:22px}
+}
+@media(max-width:640px){
+ :root{--pad:20px;--sec:68px}
+ .nav-pill{gap:10px}
+ .brand{letter-spacing:.16em;font-size:13px}
+ .brand .logo-mark{max-width:100px;height:auto;max-height:24px}
+ .hero-grid{row-gap:28px}
+ .hero-media{aspect-ratio:4/3}
+ .facts3{grid-template-columns:1fr 1fr;gap:0 14px}
+ .facts3 div{font-size:12px}
+ .sec-head{display:block;margin-bottom:28px}
+ .sec-head h2{max-width:14ch}
+ .std-group{gap:18px}
+ .f-grid{grid-template-columns:1fr 1fr;gap:26px 18px}
+ .f-brand,.f-std-col{grid-column:1/-1}
+ .f-bar{padding-top:18px}
+ .join-criteria ul{grid-template-columns:1fr}
+ .join-fields{grid-template-columns:1fr;gap:14px}
+ .join-fields .join-full{grid-column:auto}
+ .join-form-inner{padding:18px 15px}
+ .join-form-head h3{font-size:23px}
+ .cta{padding:26px 20px}
+ .cta-grid{gap:22px}
+ .form .two{grid-template-columns:1fr}
+ .acts{width:100%}
+ .acts .btn{flex:1;white-space:normal;text-align:center;padding-inline:12px}
+ .track{padding-bottom:18px}
+}
+@media(max-width:380px){
+ .f-grid{grid-template-columns:1fr}
+ .f-brand,.f-std-col{grid-column:auto}
+ .burger{padding-inline:12px}
+}
+</style>
+
+
+<style id="nvisco-dark-premium">
+:root{--ink:#f5f5f5;--ink-2:#d1d1d1;--mute:#a2a2a8;--paper:#050505;--dark:#030303;--dark-2:#0b0b0d;--line:rgba(255,255,255,.14);--line-2:rgba(255,255,255,.22);color-scheme:dark}
+html,body{background:#050505!important;color:#f4f4f4!important}
+body{background:#050505!important}
+#page{background:#050505!important}
+.nav-glass{background:rgba(5,5,5,.94)!important;border-color:rgba(255,255,255,.12)!important}
+.nav.is-scrolled .nav-glass{background:rgba(0,0,0,.98)!important}
+.nav-link{color:#d5d5d5!important}.nav-link:hover{color:#fff!important}
+.dd-menu,.links{background:#090909!important;border-color:#292929!important}
+.dd-menu button,.burger{color:#eee!important;background:#090909!important;border-color:#333!important}
+.dd-menu button:hover{background:#fff!important;color:#050505!important}
+.brand{color:#fff!important}
+.hero{background:#050505!important;color:#fff!important;border-color:#202020!important}
+.hero h1,.hero h1 span,.lede b{color:#fff!important}
+.lede,.eyebrow{color:#aaa!important}
+.facts3{border-color:#333!important}.facts3 div{color:#c9c9c9!important;border-color:#292929!important}.facts3 b{color:#fff!important}
+.hero-media{background:transparent!important;border:0!important;isolation:isolate}
+.hero-media video,.hero-media img{background:transparent!important;object-fit:contain!important;mix-blend-mode:screen!important;filter:contrast(1.08) brightness(1.12)}
+.tools-in{background:transparent!important;border-color:#292929!important}.tools-in>span{color:#aaa!important}
+.sec,.work,.std,.nv-sec{background:#050505!important;color:#f3f3f3!important}
+.sec-head h2,.sec-head h2::before{color:#fff!important}
+.sec-sub{color:#a5a5aa!important}
+.step{border-color:#292929!important;color:#777!important}.step.on{color:#fff!important}.step strong{color:inherit!important}.dt{color:#aaa!important}
+.stage{background:#080808!important;border-color:#303030!important}
+.slide.idea{background:radial-gradient(ellipse at 50% 0%,#1a1a1d 0%,#090909 70%)!important}
+.slide.idea p{color:#fff!important}
+.pill{background:rgba(0,0,0,.82)!important;border-color:#555!important;color:#fff!important}
+.w-card{background:#0b0b0c!important;border-color:#292929!important;color:#fff!important}
+.w-card .m{background:#000!important;border-color:#292929!important}
+.w-card h3{color:#fff!important}.w-card p{color:#aaa!important}
+.std{border-color:#292929!important}.std-group,.std-list,.std-item{border-color:#292929!important;background:transparent!important}
+.std-item summary,.std-item summary strong,.code{color:#f1f1f1!important}
+.std-item .n2,.std-note,.std-intro p{color:#a0a0a5!important}
+.std-body{color:#c8c8cd!important}.std-body b{color:#fff!important}
+.ed,.pack-btn{background:#0c0c0d!important;color:#eee!important;border-color:#444!important}
+.pack-btn:hover{background:#fff!important;color:#000!important}
+.cta{background:#020202!important;color:#fff!important;border:1px solid #252525!important}
+.cta h2{color:#fff!important}.cta .lead{color:#b8b8b8!important}
+.cta-media{background:transparent!important;border:0!important;isolation:isolate}
+.cta-media video,.cta-media img{background:transparent!important;object-fit:contain!important;mix-blend-mode:screen!important;filter:contrast(1.05) brightness(1.08)}
+.form input,.form select,.form textarea{color:#fff!important;border-color:#555!important;background:transparent!important}
+.form input::placeholder,.form textarea::placeholder{color:#888!important}
+.form select option{background:#090909;color:#fff}
+.btn{background:#f5f5f5!important;color:#050505!important;border-color:#f5f5f5!important}
+.btn:hover{background:transparent!important;color:#fff!important}
+.btn--lt{background:#fff!important;color:#050505!important}.btn--dim{background:transparent!important;color:#fff!important;border-color:#666!important}
+footer{background:#030303!important;color:#fff!important;border-top:1px solid #292929!important}
+.f-grid{padding-bottom:clamp(26px,4vw,44px);border-bottom:1px solid #252525}
+.f-brand-top{color:#fff!important;letter-spacing:.3em!important}.f-brand p{color:#aaa!important;max-width:34ch}
+.f-col h4{color:#fff!important}.f-col a,.f-col button,.f-col address,.f-bar{color:#999!important}
+.f-col a:hover,.f-col button:hover{color:#fff!important}
+.f-bar{border-color:#252525!important;color:#777!important}
+.f-links{display:flex;flex-direction:column;gap:5px}
+.f-col button{cursor:pointer}
+/* Shorter, more engaging engineering journey */
+#story{padding-block:clamp(44px,5vw,68px)!important}
+#story .sec-head{margin-bottom:clamp(20px,2.5vw,30px)!important}
+#story .sec-head h2{font-size:clamp(32px,4.2vw,58px)!important;max-width:17ch;line-height:1.02!important}
+#story .sec-head h2:before{margin-bottom:10px!important}
+#story .process{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)!important;gap:clamp(22px,3vw,42px)!important;align-items:stretch!important}
+#story .steps{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-content:start}
+#story .step{grid-template-columns:32px minmax(0,1fr)!important;padding:14px 0!important;border-top:1px solid #292929!important}
+#story .step:last-child{border-bottom:1px solid #292929!important}
+#story .step strong{font:500 clamp(17px,1.65vw,21px)/1.2 var(--sans)!important;letter-spacing:-.03em}
+#story .num{font-size:10px!important;color:#777!important;padding-top:4px!important}
+#story .d{margin-top:6px!important}
+#story .dt{font-size:12px!important;line-height:1.45!important;color:#999!important}
+#story .stage{aspect-ratio:5/4!important;align-self:center;max-height:460px}
+#story .slide img{object-fit:cover}
+@media(max-width:800px){#story .process{grid-template-columns:1fr!important}#story .stage{order:-1;aspect-ratio:16/10!important;max-height:none}#story .steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){#story .steps{grid-template-columns:1fr 1fr;gap:0 12px}#story .step{grid-template-columns:25px 1fr!important;padding:12px 0!important}#story .step strong{font-size:16px!important}#story .dt{font-size:11px!important}#story .sec-head h2{font-size:36px!important}}
+@media(max-width:640px){.f-grid{grid-template-columns:1fr 1fr!important}.f-brand{grid-column:1/-1}.f-std-col{grid-column:1/-1}}
+</style>
+
+
+<style id="nvisco-enterprise-refinement">
+/* NVISCO | enterprise visual system: graphite, titanium, restrained field-olive */
+:root{--ink:#f1f2ef;--ink-2:#d0d3ce;--mute:#9da39d;--paper:#090b0b;--dark:#080a09;--dark-2:#111513;--line:rgba(232,236,228,.13);--line-2:rgba(232,236,228,.22);--w:1320px;--pad:clamp(22px,5vw,76px);--sec:clamp(76px,8vw,124px);--nav-h:74px;--r-xl:3px;--r-lg:3px;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--serif:'Manrope',system-ui,sans-serif;color-scheme:dark}
+html,body,#page{background:#090b0b!important;color:#f1f2ef!important}
+body{font-family:var(--sans);letter-spacing:-.008em}
+h1,h2,h3{font-family:var(--sans)!important;font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important}
+/* Floating, smoked-glass navigation becomes more substantial on scroll */
+.nav{inset:12px 0 auto;padding-inline:var(--pad);transition:top .25s ease}
+.nav-pill{height:var(--nav-h);max-width:var(--w);padding:0 16px 0 22px;border:1px solid rgba(255,255,255,.12);border-radius:3px;box-shadow:0 10px 36px rgba(0,0,0,.2)}
+.nav-glass{background:rgba(14,17,16,.72)!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:3px!important;backdrop-filter:blur(18px) saturate(125%)!important;-webkit-backdrop-filter:blur(18px) saturate(125%)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 14px 36px rgba(0,0,0,.25)!important;transition:background .3s,border-color .3s,box-shadow .3s}
+.nav.is-scrolled .nav-pill{box-shadow:0 16px 42px rgba(0,0,0,.42)}
+.nav.is-scrolled .nav-glass{background:rgba(7,9,8,.92)!important;border-color:rgba(255,255,255,.2)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 18px 42px rgba(0,0,0,.38)!important}
+.brand{color:#f5f6f2!important;letter-spacing:.24em;font-size:14px;gap:14px}
+.brand .logo-mark{width:54px!important;height:30px!important;max-width:54px;object-fit:contain;filter:drop-shadow(0 1px 4px rgba(255,255,255,.1))}
+.nav-link{color:#d1d5cf!important;border-radius:2px;font-weight:600;font-size:12px;letter-spacing:.025em;padding:13px 14px}
+.nav-link:hover{background:rgba(255,255,255,.09)!important;color:#fff!important}
+.links .btn{margin-left:12px}
+.btn,.btn--lt,.btn--dim{border-radius:2px!important;min-height:46px;font-size:12px!important;font-weight:700!important;letter-spacing:.055em;text-transform:uppercase;padding-inline:21px}
+.btn,.btn--lt{background:#dfe3d9!important;color:#111511!important;border-color:#dfe3d9!important}
+.btn:hover,.btn--lt:hover{background:#b9c1b0!important;color:#10130f!important;border-color:#b9c1b0!important}
+.btn--dim{background:transparent!important;color:#e7e9e4!important;border-color:#59615a!important}
+.btn--dim:hover{background:rgba(255,255,255,.08)!important;color:#fff!important;border-color:#aeb5a8!important}
+.burger{border-radius:2px!important;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.22)!important;color:#f3f4ef!important}
+.dd-menu,.links{background:rgba(12,15,14,.97)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:3px!important;backdrop-filter:blur(18px)}
+.dd-menu button{color:#d5d8d2!important;border-radius:2px!important}
+.dd-menu button:hover{background:rgba(255,255,255,.1)!important;color:#fff!important}
+/* Hero: confident editorial layout, less startup-like */
+.hero{padding:calc(var(--nav-h) + 88px) 0 clamp(64px,8vw,110px)!important;background:radial-gradient(ellipse at 80% 20%,rgba(93,103,87,.13),transparent 43%),linear-gradient(115deg,#0a0d0c,#080a09 58%,#101411)!important;border-bottom:1px solid var(--line)!important}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(218,224,211,.28),transparent);pointer-events:none}
+.hero::before{display:block!important;opacity:.35;background-size:88px 88px!important;mask-image:linear-gradient(90deg,transparent,#000 55%,transparent)!important}
+.hero-grid{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)!important;align-items:center!important;gap:clamp(34px,6vw,92px)!important;min-height:min(650px,calc(100svh - 160px))!important}
+.eyebrow{color:#a9b09e!important;font-size:10px!important;letter-spacing:.24em!important;font-weight:700!important;margin-bottom:25px!important}
+.hero h1{font-size:clamp(48px,6.2vw,88px)!important;line-height:.99!important;max-width:12ch;letter-spacing:-.065em!important}
+.hero h1 span{color:#aeb5a8!important;font-weight:500!important;font-style:normal!important;margin-top:.12em!important}
+.lede{color:#a9b0aa!important;max-width:49ch!important;font-size:clamp(16px,1.3vw,18px)!important;line-height:1.8!important;margin:28px 0 32px!important}
+.lede b{color:#f1f3ed!important}
+.facts3{border-color:rgba(222,229,216,.28)!important;margin-top:clamp(38px,5vw,60px)!important}
+.facts3 div{color:#aeb4ac!important;border-color:var(--line)!important;padding-top:18px!important;font-size:12px!important;line-height:1.65!important}
+.facts3 b{font:600 clamp(24px,2.4vw,34px)/1 var(--sans)!important;color:#e7eae3!important;letter-spacing:-.05em!important;margin-bottom:9px!important}
+.hero-media{aspect-ratio:1.04/1!important;border:1px solid rgba(255,255,255,.14)!important;background:#0b0e0c!important;box-shadow:0 32px 80px rgba(0,0,0,.3),inset 0 0 0 8px rgba(255,255,255,.018)!important}
+.hero-media video,.hero-media img{object-fit:cover!important;mix-blend-mode:normal!important;filter:grayscale(.18) contrast(1.05)!important}
+/* restrained technical credibility strip */
+.tools{padding-top:0!important;background:#0b0e0c!important}
+.tools-in{padding:24px 0!important;border-bottom:1px solid var(--line)!important;gap:34px!important}
+.tools-in>span{color:#aab0a8!important;font-size:10px!important;letter-spacing:.18em!important;font-weight:700!important;text-transform:uppercase}
+.logo img{filter:saturate(1.35) contrast(1.05)!important;opacity:.94!important}
+/* Alternating deep graphite sections and disciplined content hierarchy */
+.sec,.work,.std,.nv-sec{background:#090b0b!important;color:#eef0eb!important}
+.sec-head{margin-bottom:clamp(34px,5vw,60px)!important}
+.sec-head h2{font-size:clamp(38px,5.3vw,72px)!important;max-width:16ch;line-height:1.02!important}
+.sec-head h2::before{color:#a2aa96!important;letter-spacing:.2em!important;font-size:10px!important}
+.sec-sub{color:#a1a8a1!important;max-width:58ch!important;line-height:1.8!important}
+#story{padding-block:clamp(76px,8vw,116px)!important;background:linear-gradient(180deg,#0c0f0d,#090b0b)!important}
+#story .steps{gap:0 28px!important}
+#story .step{border-color:rgba(255,255,255,.13)!important;padding:20px 0!important}
+#story .step strong{font-size:clamp(17px,1.7vw,22px)!important;font-weight:600!important;color:#dce0d9!important}
+#story .step.on strong{color:#fff!important}
+#story .num{color:#929b8b!important;font-size:10px!important;letter-spacing:.1em!important}
+#story .dt{color:#a3aaa2!important;font-size:12px!important;line-height:1.7!important}
+#story .stage{border:1px solid rgba(255,255,255,.14)!important;box-shadow:0 28px 70px rgba(0,0,0,.28)!important}
+#story .slide.idea{background:radial-gradient(ellipse at 50% 0%,#262d27,#0b0e0c 72%)!important}
+#story .slide.idea p{font-size:clamp(25px,3vw,42px)!important;font-weight:500!important}
+/* Work: quiet technical case-study panels */
+.work{border-color:var(--line)!important}
+.w-card{background:#101412!important;border:1px solid rgba(255,255,255,.14)!important;box-shadow:0 16px 38px rgba(0,0,0,.2)!important}
+.w-card .m{border-bottom:1px solid rgba(255,255,255,.12)!important}
+.w-card h3{font-size:22px!important;color:#f0f2ec!important}
+.w-card p{color:#a4aaa3!important;line-height:1.7!important}
+/* Standards and policy documents */
+.std{border-color:var(--line)!important}
+.std-group{border-color:var(--line)!important}
+.std-item{border-color:var(--line)!important}
+.std-item summary{min-height:78px!important}
+.std-item summary,.std-item summary strong,.code{color:#e9ece6!important}
+.code{font-size:22px!important;font-weight:600!important}
+.std-item .n2,.std-note,.std-intro p{color:#9ca49c!important}
+.std-body{color:#c4cac2!important}
+.ed,.pack-btn{background:#121714!important;color:#dfe4d9!important;border-color:#525b50!important}
+.ed{font-size:10px!important;letter-spacing:.07em!important}
+/* Contact: substantial dark panel, restrained contrast */
+.cta{background:linear-gradient(135deg,#171c18,#0b0e0c 70%)!important;border:1px solid rgba(255,255,255,.15)!important;box-shadow:0 28px 80px rgba(0,0,0,.24)!important;padding:clamp(32px,6vw,78px)!important}
+.cta h2{font-size:clamp(42px,5.8vw,76px)!important}
+.cta .lead{color:#aeb5ac!important;line-height:1.75!important}
+.cta-media{border:1px solid rgba(255,255,255,.16)!important}
+.form input,.form select,.form textarea{border-radius:2px!important;border:1px solid rgba(255,255,255,.2)!important;background:rgba(0,0,0,.18)!important;padding:14px 15px!important}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:#aab39f!important;background:rgba(0,0,0,.3)!important}
+.form .btn{border-radius:2px!important;background:#dfe3d9!important;color:#101410!important;border-color:#dfe3d9!important}
+.form small{color:#929b92!important}
+/* Footer as a formal corporate close */
+footer{background:#060807!important;border-top:1px solid rgba(255,255,255,.14)!important}
+.f-grid{border-bottom:1px solid rgba(255,255,255,.12)!important}
+.f-brand-top{color:#f2f4ee!important;font-size:15px!important;letter-spacing:.24em!important}
+.f-brand-top .logo-mark{width:56px!important;height:32px!important;object-fit:contain}
+.f-brand p,.f-col a,.f-col button,.f-col address,.f-bar{color:#9ca49b!important}
+.f-col h4{color:#e8ebe4!important;font-size:10px!important;letter-spacing:.2em!important}
+.f-bar{border-color:var(--line)!important}
+/* Dialogs retain contrast and match the system */
+.ov{background:rgba(0,0,0,.78)!important;backdrop-filter:blur(8px)}
+.sheet{background:#0b0e0c!important;border-color:rgba(255,255,255,.15)!important}
+.dn{background:#101411!important;border-color:var(--line)!important}
+.dn button{color:#b7beb5!important}.dn button[aria-current=true]{background:rgba(255,255,255,.12)!important;color:#fff!important}
+.pp{background:#f0f1ed!important;color:#151815!important}
+.ph{background:linear-gradient(130deg,#202820,#0c100d)!important}
+.card{background:linear-gradient(145deg,#202620,#0a0d0b)!important;border-color:rgba(255,255,255,.16)!important}
+/* Team application section */
+.join-form{background:#111513!important;color:#edf0e9!important;border-color:rgba(255,255,255,.18)!important}
+.join-windowbar{background:#202720!important;color:#edf0e9!important}
+.join-window-icon{background:#dfe3d9!important;color:#111!important}
+.join-form-head{border-color:rgba(255,255,255,.16)!important}
+.join-form-head h3{color:#f1f3ed!important}
+.join-form-head p,.join-form-head>span{color:#aab2a7!important}
+.join-fields label{color:#dce1d8!important}
+.join-fields input,.join-fields select,.join-fields textarea{background:#090c0a!important;color:#f2f3ee!important;border-color:#414a41!important;border-radius:2px!important}
+.join-fields input::placeholder,.join-fields textarea::placeholder{color:#7f887e!important}
+.join-fields select option{background:#101411!important;color:#f2f3ee!important}
+.join-fields input:focus,.join-fields select:focus,.join-fields textarea:focus{outline:0!important;border-color:#aab49e!important;box-shadow:0 0 0 3px rgba(170,180,158,.12)!important}
+.join-consent,.join-intro>p,.join-intro .join-small,.join-criteria li{color:#aab1a9!important}
+.join-criteria{border-color:var(--line)!important}.join-criteria strong{color:#e2e7de!important}.join-criteria li:before{color:#aab49e!important}
+.join-submit{background:#dfe3d9!important;color:#111!important;border-color:#dfe3d9!important;border-radius:2px!important}
+/* Responsive refinement */
+@media(max-width:960px){.nav{inset:8px 0 auto}.nav-pill{height:64px}.hero{padding-top:150px!important}.hero-grid{grid-template-columns:1fr!important;gap:32px!important}.hero-media{max-width:720px;margin-inline:auto}.links{background:rgba(10,13,11,.98)!important}.nav-link{color:#e3e7df!important}.facts3{grid-template-columns:repeat(3,1fr)!important}.facts3 div{border-bottom:0!important}}
+@media(max-width:640px){:root{--pad:20px;--sec:70px;--nav-h:62px}.nav{inset:7px 0 auto}.nav-pill{height:60px;padding-inline:12px}.brand{font-size:12px!important;gap:9px!important}.brand .logo-mark{width:44px!important;height:25px!important}.hero{padding-top:132px!important}.hero h1{font-size:clamp(43px,12vw,64px)!important}.hero-media{aspect-ratio:4/3!important}.facts3{grid-template-columns:1fr 1fr!important}.facts3 div{padding:13px 8px 13px 0!important;border-bottom:1px solid var(--line)!important}.tools-in{align-items:flex-start!important}.sec-head h2{font-size:clamp(36px,10vw,52px)!important}.cta{padding:26px 20px!important}.f-brand-top .logo-mark{width:48px!important;height:28px!important}}
+@media(prefers-reduced-motion:reduce){.nav,.nav-glass{transition:none!important}}
+</style>
+
+<style>
+
+/* NVISCO — Oxford Blue homepage background edition.
+   Colour is used only as low-intensity background illumination.
+   Brand mark, text, navigation, buttons, IPC content, and media remain untouched. */
+
+#page {
+  background-color: #05070B !important;
+  background-image:
+    radial-gradient(ellipse 72% 34% at 82% 4%, rgba(0, 53, 112, .28) 0%, rgba(0, 33, 71, .12) 42%, transparent 76%),
+    linear-gradient(180deg, #05070B 0%, #080B11 48%, #050609 100%) !important;
+}
+
+/* Hero: the strongest blue-black light sits behind the main visual, not the copy. */
+#top.hero {
+  background-color: #05070B !important;
+  background-image:
+    radial-gradient(ellipse 64% 70% at 84% 34%, rgba(0, 64, 128, .34) 0%, rgba(0, 33, 71, .18) 42%, transparent 74%),
+    radial-gradient(ellipse 40% 42% at 8% 82%, rgba(0, 43, 91, .17) 0%, transparent 74%),
+    linear-gradient(118deg, #050609 0%, #090D14 54%, #05070B 100%) !important;
+}
+
+/* Process and selected work: different placement and softer illumination. */
+#story.sec {
+  background-color: #07090E !important;
+  background-image:
+    radial-gradient(ellipse 76% 58% at 6% 18%, rgba(0, 45, 94, .22) 0%, transparent 72%),
+    linear-gradient(180deg, #080B10 0%, #06080C 100%) !important;
+}
+
+#work.sec {
+  background-color: #06080C !important;
+  background-image:
+    radial-gradient(ellipse 66% 60% at 94% 44%, rgba(0, 56, 112, .25) 0%, transparent 72%),
+    linear-gradient(145deg, #06080C 0%, #0A0D13 52%, #050609 100%) !important;
+}
+
+/* Standards background only — IPC labels and descriptions retain their original styling. */
+#standards.sec {
+  background-color: #07090D !important;
+  background-image:
+    radial-gradient(ellipse 72% 62% at 78% 12%, rgba(0, 43, 91, .20) 0%, transparent 74%),
+    linear-gradient(180deg, #07090D 0%, #05070A 100%) !important;
+}
+
+/* Contact panel and footer receive a subtle, separate blue ambience. */
+#contact.cta {
+  background-color: #05070A !important;
+  background-image:
+    radial-gradient(ellipse 74% 88% at 88% 84%, rgba(0, 58, 116, .27) 0%, transparent 72%),
+    radial-gradient(ellipse 42% 48% at 8% 12%, rgba(0, 33, 71, .16) 0%, transparent 76%),
+    linear-gradient(125deg, #050609 0%, #090D13 58%, #05070A 100%) !important;
+}
+
+footer {
+  background-color: #030508 !important;
+  background-image:
+    radial-gradient(ellipse 78% 92% at 12% 100%, rgba(0, 42, 88, .22) 0%, transparent 74%),
+    linear-gradient(180deg, #05070A 0%, #030508 100%) !important;
+}
+
+/* Tool strip: a restrained blue-black surface, not a coloured component. */
+.tools {
+  background-color: #07090D !important;
+  background-image:
+    radial-gradient(ellipse 76% 100% at 50% 50%, rgba(0, 38, 80, .16) 0%, transparent 78%) !important;
+}
+
+/* Respect reduced-motion preferences; no animation is added by this theme. */
+@media (prefers-reduced-motion: reduce) {
+  #page, #top.hero, #story.sec, #work.sec, #standards.sec, #contact.cta, footer, .tools {
+    scroll-behavior: auto !important;
+  }
+}
+
+</style>
+<style>
+/* Selected work carousel buttons: clearly visible on the dark theme */
+.car-nav{gap:12px}
+.car-nav .ic--glass{width:52px;height:52px;border-radius:2px;color:#f4f6f0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.5);box-shadow:0 8px 24px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);cursor:pointer}
+.car-nav .ic--glass svg{width:22px;height:22px;stroke-width:2.4}
+@media(hover:hover){.car-nav .ic--glass:hover{background:#e9ede3;color:#0b0e0c;border-color:#e9ede3}}
+.car-nav .ic--glass:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.car-nav .ic--glass[aria-disabled="true"]{opacity:.4}
+@media(max-width:640px){.car-nav .ic--glass{width:46px;height:46px}}
+</style>
+<style id="nv-image-rightclick-fix">
+/* Enable standard browser right-click context menu ("Save image as...") on all images */
+img, .w-card img, .hero-media img, .cta-media img, .slide img, .card img {
+  pointer-events: auto !important;
+  user-select: auto !important;
+  -webkit-user-select: auto !important;
+  -webkit-user-drag: auto !important;
+  -webkit-touch-callout: default !important;
+}
 </style>
 </head>
 <body>
-<header class="topbar">
-  <nav class="nav wrap" aria-label="Main navigation">
-    <a class="brand" href="/" aria-label="NVISCO home"><img src="nvisco-logo-mark.png" alt="NVISCO mark"><span>NVISCO</span></a>
-    <button class="menu" id="menuButton" aria-expanded="false" aria-controls="navlinks">Menu</button>
-    <div class="navlinks" id="navlinks">
-      <a href="#platform">Platform</a><a href="#divisions">Divisions</a><a href="#engineering">Engineering</a><a href="#about">About</a><a href="join.html">Join</a>
-    </div>
-    <a class="nav-cta" href="mailto:nvisco.pak@gmail.com?subject=NVISCO%20Industrial%20Enquiry">Discuss a problem <span>↗</span></a>
-  </nav>
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="i-chev" viewbox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></symbol>
+</defs>
+</svg>
+<div id="page">
+<header class="nav" id="nav">
+<div class="nav-pill">
+<span aria-hidden="true" class="nav-glass"></span>
+<a aria-label="Nvisco home" class="brand" href="#top"><img alt="" class="logo-mark" decoding="async" height="24" src="nvisco-logo-mark.png" width="76"/><span>NVISCO</span></a>
+<button aria-controls="links" aria-expanded="false" class="burger" id="burger" type="button">Menu</button>
+<nav aria-label="Primary" class="links" id="links">
+<a class="nav-link" href="#story">Process</a>
+<a class="nav-link" href="#work">Work</a>
+
+<div class="dd" id="ddStd">
+<button aria-controls="menuStd" aria-expanded="false" aria-haspopup="true" class="nav-link dd-btn" type="button">Standards<svg aria-hidden="true" class="caret"><use href="#i-chev"></use></svg></button>
+<div class="dd-menu" id="menuStd"></div>
+</div>
+<button aria-haspopup="dialog" class="nav-link" id="aboutBtn" type="button">About</button>
+<div class="dd" id="ddPol">
+<button aria-controls="menuPol" aria-expanded="false" aria-haspopup="true" class="nav-link dd-btn" type="button">Policies<svg aria-hidden="true" class="caret"><use href="#i-chev"></use></svg></button>
+<div class="dd-menu" id="menuPol"></div>
+</div>
+<a class="nav-link join-link" href="join.html">Join the team</a>
+<a class="btn btn--lt btn--sm" href="#contact">Free consultation</a>
+</nav>
+</div>
 </header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="eyebrow">Industrial intelligence & engineering</div>
-        <h1>Make industry<br><span>work smarter.</span></h1>
-        <p class="hero-copy">NVISCO is developing the engineering capabilities and digital infrastructure to help companies connect, monitor, maintain and improve the equipment they depend on.</p>
-        <div class="hero-actions"><a class="btn" href="#platform">Explore our direction <span>↘</span></a><a class="btn secondary" href="#engineering">View engineering work</a></div>
-        <p class="hero-note">A Pakistan-origin technology initiative · Building in public, proving through engineering.</p>
-      </div>
-      <div class="hero-visual">
-        <img src="system.gif" alt="Industrial engineering and machinery visual" fetchpriority="high">
-        <div class="visual-caption"><strong>Engineering the connected industrial future</strong><span>Electronics / Robotics / Systems / Software</span></div>
-      </div>
-    </div>
-    <div class="statusline"><span><i class="dot"></i> Platform concept in development</span><span>Four connected engineering divisions</span><span>Evidence before claims</span></div>
-  </div>
+<main id="main">
+<!-- Hero -->
+<section aria-labelledby="hero-h" class="hero" id="top">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+
+<h1 id="hero-h">Precision hardware, <span>engineered without compromise.</span></h1>
+<p class="lede"><b>Nvisco, your excellence partner.</b> One integrated team across electronics, mechanical design and embedded software.</p>
+<div class="acts">
+<a class="btn btn--lt" href="#contact">Free consultation</a>
+<a class="btn btn--dim" href="#story">See the process</a>
+</div>
+<div class="facts3"><div><b>14</b>layers, high-density PCB design capability</div><div><b>One</b>team from schematic to firmware</div><div><b>Firmware</b>written and tested with the board</div></div>
+</div>
+<div class="hero-media">
+<!-- Let native HTML5 handle autoplay seamlessly without JS overhead -->
+<video aria-label="Exploded view of a PCB assembly" autoplay="" id="heroVid" loop="" muted="" playsinline="" poster="pcb_board.gif" preload="metadata" src="pcb_board.mp4" webkit-playsinline=""></video>
+</div>
+</div>
 </section>
-<div class="intro-band"><div class="wrap"><p><strong>Our focus:</strong> industrial equipment is often difficult to connect, monitor and maintain. NVISCO is exploring practical ways to make those tasks more accessible — starting with real engineering problems, not empty promises.</p><a class="btn secondary" href="#about">Our approach ↗</a></div></div>
-<section class="section platform" id="platform">
-  <div class="wrap platform-grid">
-    <div class="platform-copy">
-      <div class="eyebrow">The platform we are building towards</div>
-      <h2>One workspace for the life of industrial equipment.</h2>
-      <p>The proposed NVISCO Industrial Operations Platform is intended to bring equipment records, maintenance, diagnostics, engineering work and authorized remote support into one place. It is a development direction — not a live remote-control service today.</p>
-      <div class="principle">Start by understanding the equipment. Connect safely. Diagnose with evidence. Make changes only with customer authorization. Verify the result.</div>
-      <a class="btn secondary" href="mailto:nvisco.pak@gmail.com?subject=Industrial%20Platform%20Interest">Discuss an industrial problem ↗</a>
-    </div>
-    <div class="modules">
-      <article class="module"><span class="n">01 / EQUIPMENT</span><h3>Equipment records</h3><p>Keep machine details, manuals, controller information, service history and technical documents organized.</p><span class="state">Planned capability</span></article>
-      <article class="module"><span class="n">02 / MAINTENANCE</span><h3>Maintenance & repair</h3><p>Track faults, service tasks, maintenance schedules, repair notes and verification records.</p><span class="state">Planned capability</span></article>
-      <article class="module"><span class="n">03 / CONNECTIVITY</span><h3>Monitoring & diagnostics</h3><p>Work towards secure equipment connections, status information and remote diagnostic workflows.</p><span class="state">Research & development</span></article>
-      <article class="module"><span class="n">04 / ENGINEERING</span><h3>Programming & deployment</h3><p>Plan controlled program review, backups, testing and customer-approved deployment processes.</p><span class="state">Future capability</span></article>
-    </div>
-  </div>
+<!-- Tools -->
+<div class="wrap tools">
+<div class="tools-in">
+<span>Tools and platforms</span>
+<div class="marquee" id="marquee">
+<div class="marquee-track">
+<ul class="set">
+<li class="logo"><img alt="KiCad" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/kicad"/></li>
+<li class="logo"><img alt="Python" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/python"/></li>
+<li class="logo"><img alt="C++" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/cplusplus"/></li>
+<li class="logo"><img alt="C" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/c"/></li>
+<li class="logo"><img alt="Arduino" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/arduino"/></li>
+<li class="logo"><img alt="Espressif" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/espressif"/></li>
+<li class="logo"><img alt="STMicroelectronics" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/stmicroelectronics"/></li>
+<li class="logo"><img alt="Raspberry Pi" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/raspberrypi"/></li>
+<li class="logo"><img alt="NVIDIA" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/nvidia"/></li>
+<li class="logo"><img alt="ROS" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/ros"/></li>
+<li class="logo"><img alt="Docker" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/docker"/></li>
+<li class="logo"><img alt="Linux" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/linux"/></li>
+<li class="logo"><img alt="Siemens" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/siemens"/></li>
+<li class="logo"><img alt="Git" decoding="async" loading="lazy" src="https://cdn.simpleicons.org/git"/></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Process -->
+<section aria-labelledby="story-h" class="sec" id="story">
+<div class="wrap">
+<div class="sec-head"><h2 id="story-h">Engineering, from concept to completion</h2></div>
+<div aria-label="Engineering, from concept to completion" aria-roledescription="carousel" class="process" id="process">
+<div class="steps">
+<button aria-current="step" class="step on" type="button"><span class="num">01</span><span class="body"><strong>Idea</strong><span class="d"><span class="di"><span class="dt">A free consultation turns your concept into a clear scope.</span></span></span></span></button>
+<button class="step" type="button"><span class="num">02</span><span class="body"><strong>Electronic design</strong><span class="d"><span class="di"><span class="dt">Precision schematics and high-density PCB layouts up to 14 layers.</span></span></span></span></button>
+<button class="step" type="button"><span class="num">03</span><span class="body"><strong>Mechanical design</strong><span class="d"><span class="di"><span class="dt">Parametric CAD for your product and its enclosure.</span></span></span></span></button>
+<button class="step" type="button"><span class="num">04</span><span class="body"><strong>Firmware</strong><span class="d"><span class="di"><span class="dt">Embedded code written for your exact hardware.</span></span></span></span></button>
+<button class="step" type="button"><span class="num">05</span><span class="body"><strong>Engineering</strong><span class="d"><span class="di"><span class="dt">Integration, testing and validation on real hardware.</span></span></span></span></button>
+<button class="step" type="button"><span class="num">06</span><span class="body"><strong>Product ready</strong><span class="d"><span class="di"><span class="dt">Validated files, handed over to scale and launch.</span></span></span></span></button>
+</div>
+<div class="stage" id="stage">
+<div aria-live="polite" class="slides" id="slides">
+<figure aria-label="1 of 6" aria-roledescription="slide" class="slide idea on" role="group"><blockquote><p>“I have an idea, and I want you to build…”<span aria-hidden="true" class="cursor"></span></p></blockquote></figure>
+<figure aria-hidden="true" aria-label="2 of 6" aria-roledescription="slide" class="slide" role="group"><img alt="High density PCB layout" decoding="async" height="900" loading="lazy" src="nviscopcb.jpg" width="1200"/></figure>
+<figure aria-hidden="true" aria-label="3 of 6" aria-roledescription="slide" class="slide" role="group"><img alt="Parametric 3D CAD model" decoding="async" height="900" loading="lazy" src="nviscomechanicaldesign.png" width="1200"/></figure>
+<figure aria-hidden="true" aria-label="4 of 6" aria-roledescription="slide" class="slide" role="group"><img alt="Embedded firmware" decoding="async" height="900" loading="lazy" src="nviscofirmware.jpg" width="1200"/></figure>
+<figure aria-hidden="true" aria-label="5 of 6" aria-roledescription="slide" class="slide" role="group"><img alt="Robotic welding cell engineering" decoding="async" height="900" loading="lazy" src="system.gif" width="1200"/></figure>
+<figure aria-hidden="true" aria-label="6 of 6" aria-roledescription="slide" class="slide" role="group"><img alt="Finished, product ready hardware" decoding="async" height="900" loading="lazy" src="po9.webp" width="1200"/></figure>
+</div>
+<div class="stage-ui">
+<div aria-hidden="true" class="pill pill--count"><span id="pCur">01</span> / 06</div>
+<div class="pill">
+<button aria-label="Pause autoplay" class="ic" id="pPlay" type="button">
+<svg aria-hidden="true" class="i-pause" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M9 5v14M15 5v14"></path></svg>
+<svg aria-hidden="true" class="i-play" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"></path></svg>
+</button>
+<button aria-label="Previous step" class="ic" id="pPrev" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<button aria-label="Next step" class="ic" id="pNext" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-<section class="section divisions" id="divisions">
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Four connected capabilities</div><h2>Different disciplines.<br>One engineering mission.</h2><p>NVISCO's divisions are planned capability areas. They are designed to work together on complete solutions rather than operate as unrelated service pages.</p></div>
-    <div class="division-grid">
-      <article class="division"><img src="nviscopcb.jpg" alt="Printed circuit board engineering"><div class="division-body"><span class="index">DIVISION 01</span><h3>NVISCO Electronics</h3><p>Embedded systems, industrial sensors, custom PCBs, controllers and edge devices for connected equipment.</p><span class="focus">HARDWARE & EMBEDDED SYSTEMS</span></div></article>
-      <article class="division"><img src="nviscofirmware.jpg" alt="Embedded firmware engineering"><div class="division-body"><span class="index">DIVISION 02</span><h3>NVISCO Robotics</h3><p>Robotics, robot programming, simulation, diagnostics, integration and maintenance technologies.</p><span class="focus">ROBOTICS & INTELLIGENT MACHINES</span></div></article>
-      <article class="division"><img src="system.gif" alt="Industrial systems engineering"><div class="division-body"><span class="index">DIVISION 03</span><h3>NVISCO Industrial Systems</h3><p>Industrial automation, machine connectivity, PLC integration, monitoring and production systems.</p><span class="focus">AUTOMATION & CONNECTIVITY</span></div></article>
-      <article class="division"><img src="nviscomechanicaldesign.png" alt="Mechanical and product engineering"><div class="division-body"><span class="index">DIVISION 04</span><h3>NVISCO Technologies</h3><p>Software platforms, industrial data, AI-assisted analysis, system architecture and cybersecurity.</p><span class="focus">SOFTWARE & DIGITAL INFRASTRUCTURE</span></div></article>
-    </div>
-  </div>
+<!-- Work -->
+<section aria-labelledby="work-h" class="sec work" id="work">
+<div class="wrap">
+<div class="sec-head">
+<h2 id="work-h">Selected work</h2>
+<div class="car-nav">
+<button aria-controls="wTrack" aria-label="Previous projects" class="ic ic--glass" id="wPrev" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<button aria-controls="wTrack" aria-label="Next projects" class="ic ic--glass" id="wNext" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button>
+</div>
+</div>
+</div>
+<div aria-label="Selected work" aria-roledescription="carousel" class="car">
+<div aria-label="Projects. Use the arrow keys or swipe to browse." class="track" id="wTrack" tabindex="0">
+<article aria-label="1 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="Advanced System Architecture" decoding="async" height="600" loading="lazy" src="CAD_WELD.jpg" width="800"/></div><div class="cap2"><h3>Advanced System Architecture</h3><p>Proprietary framework design optimized for intelligent system integration.</p></div></article>
+<article aria-label="2 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="High Fidelity Prototyping" decoding="async" height="600" loading="lazy" src="po13.png" width="800"/></div><div class="cap2"><h3>High Fidelity Prototyping</h3><p>Precision 3D mechanical models and layered architectures.</p></div></article>
+<article aria-label="3 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="Unified Systems" decoding="async" height="600" loading="lazy" src="po2.webp" width="800"/></div><div class="cap2"><h3>Unified Systems</h3><p>Merging mechanical hardware, electronics, and logic firmware.</p></div></article>
+<article aria-label="4 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="Edge AI Processing" decoding="async" height="600" loading="lazy" src="po8.png" width="800"/></div><div class="cap2"><h3>Edge AI Processing</h3><p>Optimized architectures for high speed computation.</p></div></article>
+<article aria-label="5 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="Complex Layer Routing" decoding="async" height="600" loading="lazy" src="pcb.png" width="800"/></div><div class="cap2"><h3>Complex Layer Routing</h3><p>Advanced high density PCB layouts engineered for maximum performance.</p></div></article>
+<article aria-label="6 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><video aria-label="Industrial machinery in operation" autoplay="" class="loopvid" loop="" muted="" playsinline="" preload="none" src="159021-818026286.mp4" webkit-playsinline=""></video></div><div class="cap2"><h3>Industry Machinery</h3><p>Automated systems built for continuous precision in demanding environments.</p></div></article>
+<article aria-label="7 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="Mechanical Enclosures" decoding="async" height="600" loading="lazy" src="cad12.png" width="800"/></div><div class="cap2"><h3>Mechanical Enclosures</h3><p>Precision 3D CAD modeling for industrial and consumer cases.</p></div></article>
+<article aria-label="8 of 8" aria-roledescription="slide" class="w-card" role="group"><div class="m"><img alt="IoT Connectivity" decoding="async" height="600" loading="lazy" src="po14.jpg" width="800"/></div><div class="cap2"><h3>IoT Connectivity</h3><p>Custom RF layouts and antenna tuning for robust wireless transmission.</p></div></article>
+</div>
+</div>
 </section>
-<section class="section lifecycle">
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">How the platform should help</div><h2>From a machine problem<br>to a verified improvement.</h2><p>The intended customer journey is practical: understand the problem, make a safe plan, carry out engineering work and record the outcome.</p></div>
-    <div class="lifecycle-grid">
-      <article class="phase"><span class="num">01 / UNDERSTAND</span><h3>Register</h3><p>Document the equipment, process, technical details and the problem.</p></article>
-      <article class="phase"><span class="num">02 / CONNECT</span><h3>Assess</h3><p>Review interfaces, available data, compatibility and risks.</p></article>
-      <article class="phase"><span class="num">03 / DIAGNOSE</span><h3>Investigate</h3><p>Use records, measurements and qualified engineering review.</p></article>
-      <article class="phase"><span class="num">04 / IMPROVE</span><h3>Implement</h3><p>Carry out approved repairs, integration or programming work.</p></article>
-      <article class="phase"><span class="num">05 / VERIFY</span><h3>Learn</h3><p>Record tests, outcomes, maintenance and next improvements.</p></article>
-    </div>
-  </div>
+<!-- Standards -->
+<section aria-labelledby="std-h" class="sec std" id="standards">
+<div class="wrap">
+<div class="sec-head"><div>
+<h2 id="std-h">Engineering standards</h2>
+<p class="sec-sub">The IPC standards our designs follow, from board architecture to the files a factory builds from. Open any standard to see what it covers, its current edition and how we use it.</p>
+</div></div>
+<div class="std-group">
+<div class="std-intro"><h3>Architecture and high density interconnect</h3><p>These standards govern complex, tightly packed electronics, so signals and structures stay reliable.</p></div>
+<div class="std-list">
+<details class="std-item" id="std-2220"><summary><span class="n2">01</span><span class="sm"><b class="code">IPC-2220 series</b><span class="ttl">The printed board design family</span></span><span class="ed">Design series</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>The IPC-2220 series is the design backbone for printed boards. IPC-2221 sets the generic rules for every board, and sectional standards such as IPC-2222 (rigid boards) and IPC-2226 (HDI boards) add the rules for a specific technology. They are used together: the generic standard first, then the sectional standard that matches the board.</p><p><b>How we use it.</b> Every Nvisco layout starts from this series. We choose the sectional standard that matches your board before the first trace is drawn.</p></div></details>
+<details class="std-item" id="std-2221"><summary><span class="n2">02</span><span class="sm"><b class="code">IPC-2221C</b><span class="ttl">Generic standard on printed board design</span></span><span class="ed">Edition C, Dec 2023</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>The foundation document of the series. It covers material and copper foil selection, conductor spacing, hole and land sizes, electrical clearance (including creepage and dielectric withstanding voltage), impedance tolerances, press fit pins and back drilling. Revision C supersedes IPC-2221B.</p><p><b>How we use it.</b> It is our baseline for stack up and material choice, conductor spacing and high voltage clearance. For mains connected products we also follow the end product safety standard, because IPC-2221 is a board design standard, not a safety standard.</p></div></details>
+<details class="std-item" id="std-2222"><summary><span class="n2">03</span><span class="sm"><b class="code">IPC-2222B</b><span class="ttl">Sectional design standard for rigid organic printed boards</span></span><span class="ed">Edition B, 2020</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>Adds the rules that are specific to rigid boards built from organic materials such as FR-4: construction types, materials, mechanical and hole requirements, lands and circuit features. It builds on IPC-2221.</p><p><b>How we use it.</b> Applied to our rigid multilayer designs, from simple two layer boards to dense multilayer stack ups.</p></div></details>
+<details class="std-item" id="std-2226"><summary><span class="n2">04</span><span class="sm"><b class="code">IPC-2226A</b><span class="ttl">Sectional design standard for HDI printed boards</span></span><span class="ed">Edition A, 2017</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>Covers high density interconnect boards: microvias, blind and buried vias, via in pad, fine pitch BGA breakout and the build ups that make them manufacturable. It is used together with IPC-2221.</p><p><b>How we use it.</b> Applied to complex, space constrained designs, including our high density layouts of up to 14 layers.</p></div></details>
+</div>
+</div>
+<div class="std-group">
+<div class="std-intro"><h3>Signal, power, thermal and components</h3><p>These standards keep boards from mistiming, overheating or failing during automated assembly.</p></div>
+<div class="std-list">
+<details class="std-item" id="std-2141"><summary><span class="n2">05</span><span class="sm"><b class="code">IPC-2141A</b><span class="ttl">Design guide for high speed controlled impedance boards</span></span><span class="ed">Edition A, 2004</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>Guidance for controlling impedance and signal timing on fast signals: trace geometry, dielectric choice, and how the stack up affects impedance.</p><p><b>How we use it.</b> We set impedance targets and the stack up before routing, then do length matching and tuning on fast buses so signals arrive together.</p></div></details>
+<details class="std-item" id="std-2152"><summary><span class="n2">06</span><span class="sm"><b class="code">IPC-2152</b><span class="ttl">Current carrying capacity in printed board design</span></span><span class="ed">Edition 2009</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>Based on measured data, it shows how much current a trace can carry for a given temperature rise, taking copper weight, trace width, planes and board thickness into account. It replaces the older charts that were part of IPC-2221.</p><p><b>How we use it.</b> We size power and motor traces, copper weights and thermal paths with it, so heavy power lines run safely without overheating.</p></div></details>
+<details class="std-item" id="std-7351"><summary><span class="n2">07</span><span class="sm"><b class="code">IPC-7351B</b><span class="ttl">Surface mount design and land pattern standard</span></span><span class="ed">Edition B, 2010</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>Defines how to design land patterns (footprints) for surface mount parts, with a naming convention and three density levels: Level A (most), B (nominal) and C (least) land protrusion. IPC-7352 (2023) is the newer companion guideline for land pattern design.</p><p><b>How we use it.</b> Every custom footprint is built to the IPC density level that suits the product, for reliable solder fillets and clean automated assembly.</p></div></details>
+</div>
+</div>
+<div class="std-group">
+<div class="std-intro"><h3>Manufacturing compliance and data handover</h3><p>These standards make sure the files we hand over can be built by a factory without errors or endless revisions.</p></div>
+<div class="std-list">
+<details class="std-item" id="std-6012"><summary><span class="n2">08</span><span class="sm"><b class="code">IPC-6012F</b><span class="ttl">Qualification and performance of rigid printed boards</span></span><span class="ed">Edition F, Oct 2023</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>Defines what a finished rigid board must meet, in three classes: Class 1 general electronics, Class 2 dedicated service electronics and Class 3 high performance or harsh environment electronics. It sets limits for plating, annular rings, hole quality and more.</p><p><b>How we use it.</b> We design annular rings, drill sizes and tolerances so your fabricator can meet Class 2 or Class 3, whichever your product needs.</p></div></details>
+<details class="std-item" id="std-a600"><summary><span class="n2">09</span><span class="sm"><b class="code">IPC-A-600M</b><span class="ttl">Acceptability of printed boards</span></span><span class="ed">Edition M, May 2025</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>The illustrated inspection guide for bare boards. It shows what is acceptable, and what is not, for each class, and is the visual companion to IPC-6012.</p><p><b>How we use it.</b> We design features so a bare board passes inspection at your chosen class, and we state that class in the fabrication notes.</p></div></details>
+<details class="std-item" id="std-a610"><summary><span class="n2">10</span><span class="sm"><b class="code">IPC-A-610J</b><span class="ttl">Acceptability of electronic assemblies</span></span><span class="ed">Edition J, 2024</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>The acceptance guide for assembled boards: solder joints, component placement, cleanliness and coating. It assumes the bare board already meets IPC-A-600.</p><p><b>How we use it.</b> We lay out and document assemblies, with correct footprints, polarity marks and test points, so acceptance at Class 2 or Class 3 is straightforward for the assembler.</p></div></details>
+<details class="std-item" id="std-2581"><summary><span class="n2">11</span><span class="sm"><b class="code">IPC-2581C</b><span class="ttl">Intelligent manufacturing data transfer</span></span><span class="ed">Edition C, Nov 2020</span><svg aria-hidden="true" class="chev"><use href="#i-chev"></use></svg></summary>
+<div class="std-body"><p>An open, single-file data format that carries the stack up, drill data, netlist, bill of materials and fabrication notes together, replacing separate Gerber and drill files that have to be matched by hand.</p><p><b>How we use it.</b> We supply IPC-2581 where your fabricator accepts it, together with conventional manufacturing files, so nothing is ambiguous.</p></div></details>
+</div>
+</div>
+<p class="std-note">Standards are published by IPC (Global Electronics Association). We design to their published requirements; this is not an IPC certification or endorsement. Editions shown are the current ones listed by IPC and its distributors in October 2026, so please confirm the edition named in your project documents.</p>
+</div>
 </section>
-<section class="section work" id="engineering">
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Engineering evidence</div><h2>Built on engineering.<br>Measured by what works.</h2><p>Selected areas of engineering work and development. Project maturity varies; examples should be evaluated by their actual documentation and test evidence.</p></div>
-    <div class="work-grid">
-      <article class="work-card"><img src="nviscopcb.jpg" alt="PCB design work"><span class="tag">Electronics</span><h3>PCB & embedded hardware</h3><p>Board design, component selection, routing and embedded system development.</p></article>
-      <article class="work-card"><img src="nviscomechanicaldesign.png" alt="Mechanical CAD design"><span class="tag">Mechanical engineering</span><h3>Mechanical design</h3><p>CAD modelling and mechanical design for product and robotics concepts.</p></article>
-      <article class="work-card"><img src="nviscofirmware.jpg" alt="Firmware development"><span class="tag">Embedded software</span><h3>Firmware & integration</h3><p>Firmware and system-level work connecting electronics, sensors and software.</p></article>
-    </div>
-    <div style="margin-top:26px"><a class="btn secondary" href="engineering.html">Explore engineering details ↗</a></div>
-  </div>
+<!-- Contact -->
+<div class="wrap cta-wrap">
+<section aria-labelledby="cta-h" class="cta" id="contact">
+<div class="cta-grid">
+<div class="cta-copy">
+<h2 id="cta-h">Let's build what's next.</h2>
+<p class="lead">Free consultation. We can sign an NDA before you share anything.</p>
+</div>
+<div class="cta-media">
+<!-- Native HTML5 handles this perfectly without showing false errors on mobile -->
+<video aria-label="Nvisco hardware showcase" autoplay="" id="ctaVid" loop="" muted="" playsinline="" preload="auto" src="cadd.mp4" webkit-playsinline=""></video>
+</div>
+<form class="form" id="inq">
+<div class="two">
+<input aria-label="Your name" autocomplete="name" name="name" placeholder="Your name" required=""/>
+<input aria-label="Email" autocomplete="email" name="email" placeholder="Email" required="" type="email"/>
+</div>
+<select aria-label="What do you need" name="need">
+<option>Full product, idea to launch</option>
+<option>Electronic design</option>
+<option>Mechanical design</option>
+<option>Firmware</option>
+</select>
+<textarea aria-label="Your idea" name="message" placeholder="Describe your idea" required=""></textarea>
+<button class="btn" type="submit">Request free consultation</button>
+<small>This opens your email app with the details filled in.</small>
+</form>
+</div>
 </section>
-<section class="section about" id="about">
-  <div class="wrap about-grid">
-    <div><div class="eyebrow">About NVISCO</div><div class="section-head"><h2>Developing technology from Pakistan for real industrial needs.</h2><p>NVISCO's long-term ambition is to develop original engineering products and systems across electronics, robotics, industrial automation and software. The company is being built step by step, with a focus on technical evidence, customer problems and responsible growth.</p></div></div>
-    <div class="about-panel"><h3>How we intend to work</h3><p>We will not claim a product, certification, customer deployment or manufacturing capability before it exists. We will distinguish research, prototypes, tested systems and commercially available solutions.</p><div class="about-points"><div><i></i><span>Start with a verified customer problem.</span></div><div><i></i><span>Build around existing equipment and open interfaces where practical.</span></div><div><i></i><span>Protect customer systems, data and operational safety.</span></div><div><i></i><span>Grow through engineering results, partnerships and reinvestment.</span></div></div></div>
-  </div>
-</section>
-<section class="cta" id="contact"><div class="wrap cta-box"><div><div class="eyebrow">Start a conversation</div><h2>Have an equipment or engineering problem?</h2><p>Tell us what you are trying to connect, monitor, maintain or improve. We are interested in understanding real problems and exploring technically responsible solutions.</p></div><a class="btn" href="mailto:nvisco.pak@gmail.com?subject=NVISCO%20Engineering%20Enquiry">Contact NVISCO ↗</a></div></section>
+</div>
 </main>
-<footer class="footer"><div class="wrap footer-in"><a class="footer-brand" href="/"><img src="nvisco-logo-mark.png" alt="">NVISCO</a><div>© <span id="year"></span> NVISCO. Engineering with evidence.</div><div class="footer-links"><a href="engineering.html">Engineering</a><a href="join.html">Join</a><a href="mailto:nvisco.pak@gmail.com">Contact</a></div></div></footer>
+<footer>
+<div class="wrap">
+<div class="f-grid">
+<div class="f-col f-brand">
+<div class="f-brand-top"><img alt="" class="logo-mark" decoding="async" height="30" src="nvisco-logo-mark.png" width="95"/><span>NVISCO</span></div>
+<p>Your excellence partner. Intelligent systems, robotics and hardware design.</p>
+<div class="f-links">
+<a href="mailto:nvisco.pak@gmail.com">nvisco.pak@gmail.com</a>
+<a href="https://www.linkedin.com/in/zain-haider-26a133314" rel="noopener" target="_blank">LinkedIn</a>
+</div>
+</div>
+<div class="f-col">
+<h4>Company</h4>
+<a href="#story">Process</a>
+<a href="#work">Work</a>
+<a href="#standards">Standards</a>
+<button data-about="" type="button">About the founder</button>
+<a href="#contact">Contact</a>
+<a href="join.html">Join the team</a>
+</div>
+<div class="f-col"><h4>For clients</h4><div id="fDocs"></div></div>
+<div class="f-col f-std-col"><h4>Engineering standards</h4><div class="f-std" id="fStd"></div></div>
+</div>
+<div class="f-bar">
+<span>© <span id="yr">2026</span> Nvisco. All rights reserved.</span>
+
+</div>
+</div>
+</footer>
+</div><!-- /#page -->
+<!-- Document drawer -->
+<div aria-hidden="true" aria-label="Nvisco documents" aria-modal="true" class="ov ov--drawer" id="docOv" role="dialog">
+<div class="sheet">
+<button aria-label="Close" class="x" data-close="" type="button">×</button>
+<nav aria-label="Documents" class="dn" id="dn"></nav>
+<div class="pp" id="pp" tabindex="-1"></div>
+</div>
+</div>
+<!-- About -->
+<div aria-hidden="true" aria-labelledby="aboutTitle" aria-modal="true" class="ov ov--ctr" id="aboutOv" role="dialog">
+<div class="card">
+<button aria-label="Close" class="x" data-close="" type="button">×</button>
+<img alt="Zain Haider" decoding="async" height="200" loading="lazy" src="unnamed.jpg" width="200"/>
+<div>
+<h2 id="aboutTitle">I'm Zain Haider</h2>
+<p>I am a multidisciplinary innovator and systems architect, bridging the gap between visionary concepts and tangible, high performance products.</p>
+<div class="soc">
+<a href="https://www.linkedin.com/in/zain-haider-26a133314" rel="noopener" target="_blank">LinkedIn</a>
+</div>
+</div>
+</div>
+</div>
 <script>
-const menuButton=document.getElementById('menuButton');
-const navlinks=document.getElementById('navlinks');
-menuButton.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
-navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
-document.getElementById('year').textContent=new Date().getFullYear();
+(()=>{
+'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const root=document.documentElement,page=$('#page');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const smooth=reduce?'auto':'smooth';
+const pad=n=>String(n).padStart(2,'0');
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- Documents ---------- */
+const UPDATED='October 2026',MAIL='nvisco.pak@gmail.com';
+const SCHED=[
+['01','Deposit','50%','50% of the total fee, paid before work begins. Work starts once the deposit is received.'],
+['02','Draft Review','Draft','When the work is done, a draft is sent to the client to review and approve.'],
+['03','Final Payment','50%','Remaining 50%, paid after the draft is approved. The final files are then sent.']
+];
+const DOCS={
+process:{g:'Process',nav:'How we work',tag:'Working process',title:'How we work',sub:'From your idea to a working product',
+lead:'This is the path every Nvisco project follows, in plain words, so you always know what is happening and what comes next.',
+facts:['Free consultation','NDA on request','Written communication'],
+terms:[
+['Your idea','You tell us what you want to build. We ask questions, listen, and write down a clear scope: what the product must do, where it will be used, its size, its power source and your budget. The first consultation is free, and we can sign an NDA before you share anything.'],
+['Research','We study similar products, the standards that apply and the technical limits of your idea. If something will not work, we tell you early and suggest a better way, so you never pay for the wrong thing later.'],
+['Component selection','We choose every main part (processor, power parts, sensors, connectors) for performance, price, availability and safety. We read the datasheets for voltage, current, temperature range and package, and we plan backup parts in case something out of stock.'],
+['Testing in online simulators','Before drawing the real schematic, we test the risky parts of the idea in online simulators: power stages, filters, signal levels and timing. This finds mistakes while they are still cheap to fix.'],
+['Schematic design in KiCad','We draw the circuit in KiCad. A small board can fit on one sheet. A large system is split into hierarchical sheets, from 1 up to 50 or more, so every block (power, processor, memory, communication, connectors) stays clean and easy to review. Every part gets a value, a footprint and a clear name.'],
+['Settings checked before layout','Before any routing, we set the rules first: layer stack up, board size, trace widths and spacing, via sizes, clearances for high voltage, impedance targets and the limits of the factory that will build the board. Getting these right first prevents expensive redesigns.'],
+['PCB layout and routing','We place the parts for signal quality, heat and assembly, then route the board. We use the right via type for job and follow design-for-manufacturing (DFM) rules so the factory can build it without questions. On fast buses we do length matching and tuning so signals arrive together, and we keep return paths short and clean.'],
+['Double-checking everything','We run the electrical and design rule checks, then review by hand: part orientation, pin 1, polarity, power and ground paths, clearances, footprints against datasheets and the 3D fit. Every detail is checked twice before anything is released.'],
+['Documentation','You receive complete documentation, not only files: the full procedure we followed, hazards to check (such as high voltage, heat and static), the settings used, and component details with their voltages and properties. Anyone can pick the design up later and understand it.'],
+['Enclosure design in Fusion 360','When the board is complete, we design its enclosure in Fusion 360 with strict care for dimensions, tolerances and rules: connector openings, mounting points, ventilation and assembly order.'],
+['Firmware','If you already have the hardware in hand, we move straight to firmware. If you do not, we join and work with you remotely, which is the industry-standard way to work across locations. Either way, the code is written for your exact hardware.'],
+['Handover and trust','You review a draft, approve it in writing, and the final files are sent after the final payment. All communication stays in written chat so every decision is clear and recorded. Trust between the firm and the client is the first and last rule of our agreement.']
+]},
+service:{g:'Agreements',nav:'Service Agreement',tag:'Terms of engagement',title:'Service Agreement',sub:'How every Nvisco project is agreed',
+lead:'Every project is agreed in writing before work starts. This is the standard structure we use. The proposal for your project fills in the scope, the fee and the delivery time.',
+facts:['Deposit: 50% before work begins','Draft approved in writing','Final files after final payment'],sched:true,sign:true,
+terms:[
+['Scope','The scope is written in your project proposal: for example schematic updates, PCB layout, mechanical design or firmware, and the final manufacturing files. Formal certification, such as UL or CE lab certification, is a separate process unless the proposal says otherwise.'],
+['Fee & Deposit','The total fee is stated in your proposal. A 50% deposit is paid before work begins. Payments are made through the platform or method agreed in the proposal.'],
+['Delivery Time','The delivery time in your proposal is counted from the day the deposit is received and work begins.'],
+['Draft & Approval','When the work is done, the provider sends a draft to the client for review. The client confirms approval of the draft in writing.'],
+['Final Payment & Files','After the draft is approved, the client pays the remaining 50%. Once it is received, the provider sends over the final files. Final files are not released before this payment.'],
+['Project Details','The client shares all files, requirements and queries before work starts. A minor change after completion has a large impact on the design.'],
+['Communication','All communication is kept in written chat so every decision is clear and recorded.'],
+['Trust','Trust between Nvisco and the client is the first and last rule of this agreement.']
+]},
+payment:{g:'Agreements',nav:'Payment & Refund',tag:'Terms of engagement',title:'Payment & Refund',sub:'Milestone billing, kept simple',
+lead:'Projects are billed by milestone, as agreed in the proposal. The first consultation is free.',
+facts:['First consultation free','50% deposit to start','50% after draft approval'],sched:true,
+terms:[
+['Milestones','Projects are billed by milestone as agreed in the written proposal.'],
+['Deposit','A deposit of 50% of the total fee is paid before work begins. Work starts once the deposit is received.'],
+['Final Payment','The remaining 50% is paid after the draft is approved. Final files are released once this payment is received.'],
+['Refunds','Delivered work is non-refundable. If we cannot deliver an agreed milestone, its unused portion is refunded.'],
+['Free Consultation','The first consultation is free and carries no obligation.']
+]},
+terms:{g:'Agreements',nav:'Terms of Service',tag:'Terms of engagement',title:'Terms of Service',sub:'What you agree to when you work with Nvisco',
+lead:'By engaging Nvisco you agree to the points below and to the written proposal for your project.',
+facts:['Applies to all projects','Written proposal first'],
+terms:[
+['Agreement','By engaging Nvisco you agree to the scope, milestones and fees in the written proposal for your project.'],
+['Timelines','Timelines depend on timely client feedback. Delivery time is counted from the day the deposit is received and work begins.'],
+['Services','Services are engineering design. Manufacturing results depend on the fabricators and components you choose.'],
+['Client Responsibilities','The client shares all files, requirements and queries before work starts.'],
+['Changes','A minor change after completion has a large impact on the whole design, so please raise changes early.'],
+['Communication','All communication is kept in written chat so every decision is clear and recorded.']
+]},
+nda:{g:'Agreements',nav:'Non-Disclosure (NDA)',tag:'Terms of engagement',title:'Non-Disclosure',sub:'Your idea stays your idea',
+lead:'On request, we sign a mutual NDA before you share proprietary ideas.',
+facts:['Mutual NDA','Signed before you share'],
+terms:[
+['Mutual NDA','On request we sign a mutual NDA before you share proprietary ideas. Just ask in your first message.'],
+['What is protected','Project files, schematics and business details are kept confidential.'],
+['How it is used','Everything you share is used only for your project.'],
+['Duration','Confidentiality continues after the project ends.']
+]},
+ip:{g:'Agreements',nav:'Intellectual Property',tag:'Terms of engagement',title:'Intellectual Property',sub:'Who owns what',
+lead:'You own your final deliverables once payment is complete.',
+facts:['You own the final files','Our tools stay ours'],
+terms:[
+['Your deliverables','You own the final deliverables once payment is complete. Final files are released after the final payment.'],
+['Our tools and methods','Nvisco keeps ownership of its pre-existing tools and methods and licenses them to you for use in your product.'],
+['Showing your work','We do not show your work publicly without written consent.']
+]},
+privacy:{g:'Privacy and notices',nav:'Privacy Policy',tag:'Privacy',title:'Privacy Policy',sub:'What we collect and why',
+lead:'We collect only what you send us, and we do not sell your data.',
+facts:['No data sold','Anonymous analytics only'],
+terms:[
+['What we collect','Only what you send us, such as your name, email and project details.'],
+['Why we collect it','To reply to enquiries and deliver services.'],
+['Selling data','We do not sell your data.'],
+['Analytics','We use Google Analytics for anonymous traffic statistics.'],
+['Your data','To access or delete your data, email '+MAIL+'.']
+]},
+cookie:{g:'Privacy and notices',nav:'Cookie Policy',tag:'Privacy',title:'Cookie Policy',sub:'Cookies on this site',
+lead:'This site uses cookies only for analytics and basic function.',
+facts:['Analytics and basic function only'],
+terms:[
+['What we use','Cookies for analytics and basic function only.'],
+['Your control','You can block or delete cookies in your browser settings.'],
+['If you block them','The site works normally without them.']
+]},
+disclaimer:{g:'Privacy and notices',nav:'Disclaimer',tag:'Notice',title:'Disclaimer',sub:'Please read',
+lead:'Information on this site is general.',
+facts:['General information','Engineering services'],
+terms:[
+['General information','Information on this site is general and is not a substitute for the written proposal for your project.'],
+['Engineering services','Designs are provided as engineering services.'],
+['Compliance','Clients are responsible for compliance testing and certification (such as CE, FCC or safety approvals) of their final product.'],
+['IPC standards','IPC standards named on this site are published by IPC. We design to their published requirements. This is not an IPC certification or endorsement.']
+]}
+};
+
+const DOC_ORDER=['process','service','payment','terms','nda','ip','privacy','cookie','disclaimer'];
+const POL_ORDER=DOC_ORDER.slice(1);
+
+const docHTML=d=>{
+const terms=d.terms.map((x,i)=>`<div class="term"><i>${pad(i+1)}</i><div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div></div>`).join('');
+const sched=d.sched?`<p class="lbl" style="margin-top:30px">Payment schedule</p><div class="sched">${SCHED.map(s=>`<div><i>${s[0]}</i><b>${s[1]}</b><strong>${s[2]}</strong><p>${s[3]}</p></div>`).join('')}</div>`:'';
+const sign=d.sign?`<div class="sign"><div><span class="lbl">Service provider</span><div class="line">Nvisco</div><small>Nvisco, Date</small></div><div><span class="lbl">Client</span><div class="line"></div><small>Client name, Date</small></div></div>`:'';
+return `<div class="ph"><small>Nvisco</small><small>${esc(d.tag)}</small><h2>${esc(d.title)}</h2><em>${esc(d.sub)}</em></div>
+<div class="pbody">
+<div class="dgrid"><div><span class="lbl">Service provider</span><strong>Nvisco</strong><span>Hardware engineering</span></div><div><span class="lbl">Contact</span><strong>${esc(MAIL)}</strong><span>Written chat</span></div></div>
+<p class="dlead">${esc(d.lead)}</p>
+<div class="facts">${d.facts.map(f=>`<span>${esc(f)}</span>`).join('')}<span>Last updated ${UPDATED}</span></div>
+${sched}
+<p class="lbl" style="margin-top:34px">${d.sign?'Agreed by both parties':'Details'}</p>
+<div class="terms" style="margin-top:12px">${terms}</div>
+${sign}
+<p class="pnote">Questions about this document? Write to <a href="mailto:${MAIL}">${MAIL}</a>.</p>
+</div>`;
+};
+
+/* ---------- Overlays with focus trap ---------- */
+const docOv=$('#docOv'),aboutOv=$('#aboutOv');
+let openOv=null,lastFocus=null;
+
+const showOv=ov=>{
+lastFocus=document.activeElement;openOv=ov;
+ov.classList.add('on');ov.setAttribute('aria-hidden','false');
+root.classList.add('lock');page.inert=true;
+$('.x',ov).focus({preventScroll:true});
+};
+const hideOv=()=>{
+if(!openOv)return;
+openOv.classList.remove('on');openOv.setAttribute('aria-hidden','true');
+root.classList.remove('lock');page.inert=false;openOv=null;
+if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true});
+};
+
+$$('.ov').forEach(o=>o.addEventListener('mousedown',e=>{if(e.target===o)hideOv()}));  document.addEventListener('keydown',e=>{  if(!openOv)return;  if(e.key==='Escape'){hideOv();return}  if(e.key!=='Tab')return;  const f=$$
+('button,a[href],[tabindex]:not([tabindex="-1"])',openOv).filter(x=>x.offsetParent!==null);
+if(!f.length)return;
+const first=f[0],last=f[f.length-1];
+if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
+
+const dn=$('#dn'),pp=$('#pp');
+function openDoc(id){
+let h='',g='';
+DOC_ORDER.forEach(k=>{const d=DOCS[k];if(d.g!==g){g=d.g;h+=`<h4>${esc(g)}</h4>`}h+=`<button type="button" data-doc="${k}"${k===id?' aria-current="true"':''}>${esc(d.nav)}</button>`});
+dn.innerHTML=h;
+pp.innerHTML=docHTML(DOCS[id]);pp.scrollTop=0;
+pp.setAttribute('aria-label',DOCS[id].title);docOv.setAttribute('aria-label','Nvisco documents');
+if(openOv!==docOv)showOv(docOv);
+const cur=$('[aria-current="true"]',dn);  if(cur&&dn.scrollWidth>dn.clientWidth)cur.scrollIntoView({inline:'center',block:'nearest'});  }   /* ---------- Menus built from page content ---------- */  const STD=$$('.std-item').map(el=>({
+id:el.id.replace('std-',''),
+n:$('.n2',el)?.textContent.trim()||'',
+code:$('.code',el)?.textContent.trim()||'IPC standard',
+title:$('.ttl',el)?.textContent.trim()||'Engineering standard',
+edition:$('.ed',el)?.textContent.trim()||'IPC design reference',
+grp:$('.std-intro h3',el.closest('.std-group'))?.textContent.trim()||'Engineering standards',grpNote:$('.std-intro p',el.closest('.std-group'))?.textContent.trim()||'',
+body:$('.std-body',el)?.innerHTML||'<p>Overview currently unavailable.</p>'
+}));
+const stdList=STD.map(s=>`<button type="button" data-std="${s.id}"><span class="n">${s.n}</span>${esc(s.code)}</button>`).join('');
+$('#menuStd').innerHTML=stdList;
+$('#fStd').innerHTML=stdList;
+$('#menuPol').innerHTML=POL_ORDER.map((k,i)=>`<button type="button" data-doc="${k}"><span class="n">${pad(i+1)}</span>${esc(DOCS[k].nav)}</button>`).join('');
+$('#fDocs').innerHTML=DOC_ORDER.map(k=>`<button type="button" data-doc="${k}">${esc(DOCS[k].nav)}</button>`).join('');
+
+const stdHTML=s=>{
+const box=document.createElement('div');box.innerHTML=s.body;
+const ps=$$('p',box);
+const how=ps.find(p=>/^how we use it/i.test(p.textContent.trim()));
+const what=ps.filter(p=>p!==how).map(p=>p.textContent.trim()).join(' ');
+const use=how?how.textContent.replace(/^\s*how we use it\.?\s*/i,'').trim():'';
+const items=[['What it covers',what]];if(use)items.push(['How Nvisco uses it',use]);
+const terms=items.map((x,i)=>`<div class="term"><i>${pad(i+1)}</i><div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div></div>`).join('');
+const note=$('.std-note')?.textContent.trim()||'';
+return `<div class="ph"><small>Nvisco</small><small>${esc(s.grp)}</small><h2>${esc(s.code)}</h2><em>${esc(s.title)}</em></div>
+<div class="pbody">
+<div class="dgrid"><div><span class="lbl">Published by</span><strong>IPC</strong><span>Global Electronics Association</span></div><div><span class="lbl">Edition</span><strong>${esc(s.edition)}</strong><span>Current edition, ${UPDATED}</span></div></div>
+<p class="dlead">${esc(s.grpNote)}</p>
+<div class="facts"><span>Standard ${esc(s.n)} of ${pad(STD.length)}</span><span>Last updated ${UPDATED}</span></div>
+<p class="lbl" style="margin-top:34px">Details</p>
+<div class="terms" style="margin-top:12px">${terms}</div>
+<p class="pnote">${esc(note)}</p>
+<p class="pnote">Questions about this standard? Write to <a href="mailto:${MAIL}">${MAIL}</a>.</p>
+</div>`;
+};
+function openStd(id){
+const cur=STD.find(x=>x.id===String(id));if(!cur)return;
+let h='',g='';
+STD.forEach(x=>{if(x.grp!==g){g=x.grp;h+=`<h4>${esc(g)}</h4>`}h+=`<button type="button" data-std="${x.id}"${x===cur?' aria-current="true"':''}>${esc(x.code)}</button>`});
+dn.innerHTML=h;
+pp.innerHTML=stdHTML(cur);pp.scrollTop=0;
+pp.setAttribute('aria-label',cur.code);docOv.setAttribute('aria-label','IPC standards');
+if(openOv!==docOv)showOv(docOv);
+const c=$('[aria-current="true"]',dn);if(c&&dn.scrollWidth>dn.clientWidth)c.scrollIntoView({inline:'center',block:'nearest'});
+}
+
+/* Logic for Mobile Engineering Standards Exclusive Accordion */
+$$('.std-item').forEach(det => {  det.addEventListener('toggle', () => {  if (det.open && window.innerWidth <= 960) {  $$
+('.std-item').forEach(other => { if (other !== det) other.open = false; });
+}
+});
+});
+
+/* ---------- Navigation ---------- */
+const nav=$('#nav'),links=$('#links'),burger=$('#burger');  let nraf=0;  const navState=()=>{nraf=0;nav.classList.toggle('is-scrolled',scrollY>24)};  addEventListener('scroll',()=>{if(!nraf)nraf=requestAnimationFrame(navState)},{passive:true});navState();   const setMenu=o=>{links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.textContent=o?'Close':'Menu'};  const closeDD=except=>$$('.dd.open').forEach(d=>{if(d!==except){d.classList.remove('open');$('.dd-btn',d).setAttribute('aria-expanded','false')}});
+
+burger.addEventListener('click',()=>setMenu(!links.classList.contains('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!openOv){closeDD();setMenu(false)}});
+document.addEventListener('click',e=>{
+const t=e.target;
+const doc=t.closest('[data-doc]');if(doc){closeDD();setMenu(false);openDoc(doc.dataset.doc);return}
+const std=t.closest('[data-std]');if(std){closeDD();setMenu(false);openStd(std.dataset.std);return}
+const ddb=t.closest('.dd-btn');
+if(ddb){const d=ddb.closest('.dd'),o=!d.classList.contains('open');closeDD();d.classList.toggle('open',o);ddb.setAttribute('aria-expanded',o);return}
+if(!t.closest('.dd'))closeDD();
+if(t.closest('#aboutBtn,[data-about]')){setMenu(false);showOv(aboutOv);return}
+if(t.closest('[data-close]')){hideOv();return}
+if(!t.closest('#links,#burger')||t.closest('#links a[href^="#"]'))setMenu(false);
+});
+
+/* ---------- Tools marquee ---------- */
+(()=>{
+const mq=$('#marquee');if(!mq||reduce)return;
+const track=$('.marquee-track',mq),set=$('.set',track),copy=set.cloneNode(true);  copy.setAttribute('aria-hidden','true');$$('img',copy).forEach(i=>{i.alt=''});
+track.appendChild(copy);mq.classList.add('is-live');
+})();
+
+/* ---------- Process carousel (auto-advances, no progress bars) ---------- */
+(()=>{
+const el=$('#process');if(!el)return;
+const steps=$$('.step',el),slides=$$('.slide',el),n=steps.length;
+const cur=$('#pCur'),play=$('#pPlay');
+let i=0,off=reduce,seen=false,timer=0;
+
+const go=k=>{
+i=(k+n)%n;
+steps.forEach((s,j)=>{const a=j===i;s.classList.toggle('on',a);a?s.setAttribute('aria-current','step'):s.removeAttribute('aria-current')});
+slides.forEach((s,j)=>{const a=j===i;s.classList.toggle('on',a);s.setAttribute('aria-hidden',a?'false':'true')});
+cur.textContent=pad(i+1);
+restart();
+};
+
+function restart(){
+clearTimeout(timer);
+if(off||!seen||document.hidden)return;
+timer=setTimeout(()=>go(i+1),5500);
+}
+
+steps.forEach((s,j)=>s.addEventListener('click',()=>go(j)));
+$('#pPrev').addEventListener('click',()=>go(i-1));
+$('#pNext').addEventListener('click',()=>go(i+1));
+if(reduce)play.hidden=true;
+else play.addEventListener('click',()=>{off=!off;play.classList.toggle('is-off',off);play.setAttribute('aria-label',off?'Start autoplay':'Pause autoplay');restart()});
+
+if(window.IntersectionObserver){new IntersectionObserver(([e])=>{seen=e.isIntersecting;restart()},{threshold:.35}).observe(el)}else{seen=true}
+document.addEventListener('visibilitychange',restart);
+
+el.addEventListener('keydown',e=>{
+if(!e.target.closest('.steps'))return;
+const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+let to=null;if(d)to=i+d;else if(e.key==='Home')to=0;else if(e.key==='End')to=n-1;
+if(to===null)return;e.preventDefault();go(to);steps[i].focus();
+});
+
+const stage=$('#stage');let sx=0,sy=0,down=false;
+stage.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;down=true;sx=e.clientX;sy=e.clientY});
+stage.addEventListener('pointerup',e=>{if(!down)return;down=false;const dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4)go(i+(dx<0?1:-1))});
+stage.addEventListener('pointercancel',()=>{down=false});
+})();
+
+/* ---------- Work carousel ---------- */
+(()=>{
+const track=$('#wTrack');if(!track)return;
+const prev=$('#wPrev'),next=$('#wNext'),cards=$$('.w-card',track);
+const stepW=()=>(parseFloat(getComputedStyle(track).columnGap)||0)+cards[0].getBoundingClientRect().width;
+const maxL=()=>Math.max(0,track.scrollWidth-track.clientWidth);
+const idx=()=>Math.round(track.scrollLeft/stepW());
+const to=k=>track.scrollTo({left:clamp(k*stepW(),0,maxL()),behavior:smooth});
+let raf=0;
+const paint=()=>{raf=0;const m=maxL(),l=track.scrollLeft;prev.setAttribute('aria-disabled',l<=2);next.setAttribute('aria-disabled',l>=m-2)};
+const queue=()=>{if(!raf)raf=requestAnimationFrame(paint)};
+
+prev.addEventListener('click',()=>to(idx()-1));
+next.addEventListener('click',()=>to(idx()+1));
+track.addEventListener('scroll',queue,{passive:true});
+addEventListener('resize',queue);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();to(idx()+1)}else if(e.key==='ArrowLeft'){e.preventDefault();to(idx()-1)}});
+
+let drag=null;
+track.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)drag={x:e.clientX,l:track.scrollLeft,moved:false}});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(!drag.moved&&Math.abs(dx)>4){drag.moved=true;track.classList.add('is-drag')}if(drag.moved)track.scrollLeft=drag.l-dx});
+const end=()=>{if(!drag)return;const m=drag.moved;drag=null;track.classList.remove('is-drag');if(m)to(idx())};
+addEventListener('pointerup',end);addEventListener('pointercancel',end);
+paint();
+})();
+
+/* ---------- Contact form → email ---------- */
+$('#inq').addEventListener('submit',e=>{
+e.preventDefault();
+const d=new FormData(e.target);
+const body=`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nNeed: ${d.get('need')}\n\n${d.get('message')}`;
+location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Consultation request from '+d.get('name'))+'&body='+encodeURIComponent(body);
+});
+
+})();
 </script>
+
+
+<script>(function(){var B="https://nvisco.com/",rel=function(u){return u&&!/^(https?:|data:|blob:|#|\/\/)/.test(u);};
+function fix(el,attr){var u=el.getAttribute(attr);if(!rel(u)||el.dataset.nvfb)return;var t=new Image();t.onerror=function(){el.dataset.nvfb=1;el.setAttribute(attr,B+u.replace(/^\.?\//,""));if(el.load)try{el.load()}catch(e){}};t.src=u;}
+function run(){document.querySelectorAll("img[src]").forEach(function(i){i.addEventListener("error",function(){if(!i.dataset.nvfb){var u=i.getAttribute("src");if(rel(u)){i.dataset.nvfb=1;i.src=B+u;}}});if(i.complete&&i.naturalWidth===0){var u=i.getAttribute("src");if(rel(u)&&!i.dataset.nvfb){i.dataset.nvfb=1;i.src=B+u;}}});
+document.querySelectorAll("video").forEach(function(v){fix(v,"poster");var u=v.getAttribute("src");if(rel(u)){v.addEventListener("error",function(){if(!v.dataset.nvv){v.dataset.nvv=1;v.src=B+u;v.load();v.play&&v.play().catch(function(){});}});}});
+document.querySelectorAll("link[rel~=icon],link[rel=preload]").forEach(function(l){var u=l.getAttribute("href");if(rel(u))l.setAttribute("href",B+u);});
+document.querySelectorAll("a[href]").forEach(function(a){var u=a.getAttribute("href");if(/\.(jpg|png|webp|gif|mp4)$/i.test(u)&&rel(u))a.setAttribute("href",B+u);});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();window.addEventListener("load",run);})();</script>
+<script>
+/* Performance: defer off-screen media, avoid decoding every image at startup,
+   and only start muted autoplay videos while they are near the viewport. */
+(()=> {
+  const imgs=[...document.images];
+  imgs.forEach((img,i)=>{
+    if(!img.hasAttribute('loading')) img.loading=(i<2?'eager':'lazy');
+    if(!img.hasAttribute('decoding')) img.decoding='async';
+    if(i===0) img.fetchPriority='high';
+  });
+  const videos=[...document.querySelectorAll('video')];
+  videos.forEach(v=>{
+    v.preload='none';
+    v.setAttribute('playsinline','');
+    if(!v.hasAttribute('muted'))v.muted=true;
+  });
+  if(!('IntersectionObserver' in window)){
+    videos.forEach(v=>{v.preload='metadata';});
+    return;
+  }
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      const v=entry.target;
+      if(entry.isIntersecting){
+        if(v.preload==='none'){v.preload='metadata';v.load();}
+        if(v.autoplay){const p=v.play();if(p&&p.catch)p.catch(()=>{});}
+      }else if(v.autoplay){
+        v.pause();
+      }
+    });
+  },{rootMargin:'300px 0px'});
+  videos.forEach(v=>observer.observe(v));
+})();
+</script>
+
 </body>
 </html>
