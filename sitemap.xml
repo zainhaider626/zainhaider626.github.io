@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://nvisco.com/</loc></url>
-<url><loc>https://nvisco.com/platform.html</loc></url>
-<url><loc>https://nvisco.com/engineering.html</loc></url>
-<url><loc>https://nvisco.com/standards.html</loc></url>
-<url><loc>https://nvisco.com/policies.html</loc></url>
-<url><loc>https://nvisco.com/join.html</loc></url>
+  <url><loc>https://nvisco.com/</loc></url>
+  <url><loc>https://nvisco.com/solutions.html</loc></url>
+  <url><loc>https://nvisco.com/remote-support.html</loc></url>
+  <url><loc>https://nvisco.com/industries.html</loc></url>
+  <url><loc>https://nvisco.com/work.html</loc></url>
+  <url><loc>https://nvisco.com/process.html</loc></url>
+  <url><loc>https://nvisco.com/about.html</loc></url>
+  <url><loc>https://nvisco.com/platform.html</loc></url>
+  <url><loc>https://nvisco.com/start-project.html</loc></url>
+  <url><loc>https://nvisco.com/standards.html</loc></url>
+  <url><loc>https://nvisco.com/policies.html</loc></url>
+  <url><loc>https://nvisco.com/join.html</loc></url>
 </urlset>
