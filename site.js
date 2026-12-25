@@ -13,7 +13,7 @@ maintenance.setAttribute('role','status');
 maintenance.setAttribute('aria-labelledby','maintenance-title');
 maintenance.innerHTML=`
   <div class="maintenance-shell">
-    <a class="maintenance-brand" href="https://nvisco.com/" aria-label="NVISCO"><img src="nvisco-logo-mark.webp" alt="NVISCO" class="maintenance-logo"></a>
+    <a class="maintenance-brand" href="https://nvisco.com/" aria-label="nvisco"><img src="nvisco-logo-mark.webp" alt="" class="maintenance-logo"><span class="maintenance-wordmark">nvisco</span></a>
     <div class="maintenance-rule" aria-hidden="true"><span></span></div>
     <p class="maintenance-label">PAKISTAN · ENGINEERING · TECHNOLOGY</p>
     <h1 id="maintenance-title">Be patient<span>.</span></h1>
