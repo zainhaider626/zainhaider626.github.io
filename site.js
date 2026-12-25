@@ -13,13 +13,11 @@ maintenance.setAttribute('role','status');
 maintenance.setAttribute('aria-labelledby','maintenance-title');
 maintenance.innerHTML=`
   <div class="maintenance-shell">
-    <div class="maintenance-topline"><span>NVISCO</span><span>PAKISTAN · ENGINEERING · TECHNOLOGY</span></div>
-    <img class="maintenance-logo" src="nvisco-logo-mark.webp" alt="NVISCO" width="220" height="64">
-    <div class="maintenance-copy">
-      <p class="maintenance-kicker">A NEW CHAPTER IS TAKING SHAPE</p>
-      <h1 id="maintenance-title">Be patient<span>.</span></h1>
-      <p class="maintenance-message">More is coming from Pakistan’s tech industry.</p>
-    </div>
+    <a class="maintenance-brand" href="https://nvisco.com/" aria-label="NVISCO"><img src="nvisco-logo-mark.webp" alt="NVISCO" class="maintenance-logo"></a>
+    <div class="maintenance-rule" aria-hidden="true"><span></span></div>
+    <p class="maintenance-label">PAKISTAN · ENGINEERING · TECHNOLOGY</p>
+    <h1 id="maintenance-title">Be patient<span>.</span></h1>
+    <p class="maintenance-message">More is coming from Pakistan’s tech industry.</p>
     <div class="maintenance-bottom"><span>BUILT WITH PURPOSE.</span><span>© <b data-maintenance-year></b> NVISCO</span></div>
   </div>`;
 document.body.appendChild(maintenance);
